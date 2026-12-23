@@ -1,0 +1,400 @@
+{
+  "slug": "kokosky-de-luxe",
+  "nazev": "Kokosky de luxe",
+  "cas": "asi 4 hodiny",
+  "porce": "cca 4 plechy",
+  "obtiznost": "náročná",
+  "foto": "",
+  "ingredience": [
+    {
+      "mnozstvi": "150",
+      "jednotka": "g",
+      "nazev": "másla pokojové teploty, na kostičky"
+    },
+    {
+      "mnozstvi": "95",
+      "jednotka": "g",
+      "nazev": "moučkového cukru"
+    },
+    {
+      "mnozstvi": "40",
+      "jednotka": "g",
+      "nazev": "strouhaného kokosu"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "špetka",
+      "nazev": "soli"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "vejce"
+    },
+    {
+      "mnozstvi": "280",
+      "jednotka": "g",
+      "nazev": "hladké mouky"
+    },
+    {
+      "mnozstvi": "5",
+      "jednotka": "ks",
+      "nazev": "bílků"
+    },
+    {
+      "mnozstvi": "300",
+      "jednotka": "g",
+      "nazev": "krupicového cukru"
+    },
+    {
+      "mnozstvi": "150",
+      "jednotka": "g",
+      "nazev": "strouhaného kokosu (přidávat postupně)"
+    },
+    {
+      "mnozstvi": "125",
+      "jednotka": "ml",
+      "nazev": "smetany ke šlehání"
+    },
+    {
+      "mnozstvi": "100",
+      "jednotka": "g",
+      "nazev": "tmavé čokolády (70 %), nalámané"
+    },
+    {
+      "mnozstvi": "250",
+      "jednotka": "g",
+      "nazev": "změklého másla"
+    },
+    {
+      "mnozstvi": "50",
+      "jednotka": "g",
+      "nazev": "moučkového cukru (nebo podle chuti)"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "brusinkový džem (nebo rybízová zavařenina)"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "lžička",
+      "nazev": "tuzemáku"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "rozpuštěná čokoláda na ozdobení"
+    }
+  ],
+  "postup": [
+    {
+      "text": "Máslo v robotu vyšlehat dohladka a do nadýchana",
+      "casovac_min": null
+    },
+    {
+      "text": "Přidat moučkový cukr, kokos a sůl, nakonec vejce a prosátou mouku a zpracovat soudržné těsto",
+      "casovac_min": null
+    },
+    {
+      "text": "Těsto zabalit do potravinářské fólie a nechat 1 hodinu chladit v lednici",
+      "casovac_min": 60
+    },
+    {
+      "text": "Bílky s cukrem šlehat v misce nad vodní lázní, dokud se cukr úplně nerozpustí",
+      "casovac_min": null
+    },
+    {
+      "text": "Mimo lázeň došlehat do pevného lesklého sněhu",
+      "casovac_min": null
+    },
+    {
+      "text": "Stěrkou opatrně po částech vmíchat kokos (podle jeho savosti nemusí být potřeba všechen)",
+      "casovac_min": null
+    },
+    {
+      "text": "Troubu předehřát na 100 °C, horký vzduch",
+      "casovac_min": null
+    },
+    {
+      "text": "Sáčkem s hladkou kulatou špičkou nastříkat malé kokosky na plech s pečicím papírem",
+      "casovac_min": null
+    },
+    {
+      "text": "Sušit 60–90 minut, dokud neztuhnou a lehce nezrůžoví, pak nechat úplně vychladnout",
+      "casovac_min": 60
+    },
+    {
+      "text": "Troubu přepnout na horní a spodní ohřev a zvýšit na 160 °C",
+      "casovac_min": null
+    },
+    {
+      "text": "Vychlazené těsto vyválet na 3–4 mm a vykrájet kolečka stejně velká jako kokosky",
+      "casovac_min": null
+    },
+    {
+      "text": "Péct na pečicím papíru asi 8 minut dozlatova",
+      "casovac_min": 8
+    },
+    {
+      "text": "Kolečka nechat úplně vychladnout",
+      "casovac_min": null
+    },
+    {
+      "text": "Smetanu přivést k varu, zalít s ní čokoládu, promíchat dohladka a nechat zchladnout na pokojovou teplotu",
+      "casovac_min": null
+    },
+    {
+      "text": "Máslo s moučkovým cukrem vyšlehat do pěny a po lžících zašlehat čokoládovou směs (obě musí mít stejnou pokojovou teplotu)",
+      "casovac_min": null
+    },
+    {
+      "text": "Pokud se krém srazí, na pár vteřin ho ohřát v mikrovlnce, až po okrajích mírně povolí, a znovu vyšlehat",
+      "casovac_min": null
+    },
+    {
+      "text": "Krém dát do sáčku s hladkou kulatou špičkou",
+      "casovac_min": null
+    },
+    {
+      "text": "Po obvodu koleček nastříkat krém, do středu dát džem smíchaný s tuzemákem a přiklopit kokoskou",
+      "casovac_min": null
+    },
+    {
+      "text": "Dát na 15–20 minut do mrazáku, aby krém ztuhl",
+      "casovac_min": 15
+    },
+    {
+      "text": "Spodek namočit do rozpuštěné čokolády a nechat okapat na mřížce. Úspornější, ale pracnější je potřít čokoládu štětcem po obvodu",
+      "casovac_min": null
+    },
+    {
+      "text": "Hotové kokosky uchovávat v chladu",
+      "casovac_min": null
+    }
+  ],
+  "casy": [
+    {
+      "popis": "Chlazení těsta",
+      "hodnota": "1 hodina"
+    },
+    {
+      "popis": "Sušení kokosek",
+      "hodnota": "60 až 90 minut"
+    },
+    {
+      "popis": "Pečení koleček",
+      "hodnota": "8 minut na plech"
+    },
+    {
+      "popis": "Tuhnutí krému",
+      "hodnota": "15 až 20 minut"
+    }
+  ],
+  "casti": [
+    {
+      "nazev": "Kokosová kolečka",
+      "cas": "asi 1 a půl hodiny",
+      "ingredience": [
+        {
+          "mnozstvi": "150",
+          "jednotka": "g",
+          "nazev": "másla pokojové teploty, na kostičky"
+        },
+        {
+          "mnozstvi": "95",
+          "jednotka": "g",
+          "nazev": "moučkového cukru"
+        },
+        {
+          "mnozstvi": "40",
+          "jednotka": "g",
+          "nazev": "strouhaného kokosu"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "špetka",
+          "nazev": "soli"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "ks",
+          "nazev": "vejce"
+        },
+        {
+          "mnozstvi": "280",
+          "jednotka": "g",
+          "nazev": "hladké mouky"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Máslo v robotu vyšlehat dohladka a do nadýchana",
+          "casovac_min": null
+        },
+        {
+          "text": "Přidat moučkový cukr, kokos a sůl, nakonec vejce a prosátou mouku a zpracovat soudržné těsto",
+          "casovac_min": null
+        },
+        {
+          "text": "Těsto zabalit do potravinářské fólie a nechat 1 hodinu chladit v lednici",
+          "casovac_min": 60
+        }
+      ]
+    },
+    {
+      "nazev": "Kokosky",
+      "cas": "asi 2 hodiny",
+      "ingredience": [
+        {
+          "mnozstvi": "5",
+          "jednotka": "ks",
+          "nazev": "bílků"
+        },
+        {
+          "mnozstvi": "300",
+          "jednotka": "g",
+          "nazev": "krupicového cukru"
+        },
+        {
+          "mnozstvi": "150",
+          "jednotka": "g",
+          "nazev": "strouhaného kokosu (přidávat postupně)"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Bílky s cukrem šlehat v misce nad vodní lázní, dokud se cukr úplně nerozpustí",
+          "casovac_min": null
+        },
+        {
+          "text": "Mimo lázeň došlehat do pevného lesklého sněhu",
+          "casovac_min": null
+        },
+        {
+          "text": "Stěrkou opatrně po částech vmíchat kokos (podle jeho savosti nemusí být potřeba všechen)",
+          "casovac_min": null
+        },
+        {
+          "text": "Troubu předehřát na 100 °C, horký vzduch",
+          "casovac_min": null
+        },
+        {
+          "text": "Sáčkem s hladkou kulatou špičkou nastříkat malé kokosky na plech s pečicím papírem",
+          "casovac_min": null
+        },
+        {
+          "text": "Sušit 60–90 minut, dokud neztuhnou a lehce nezrůžoví, pak nechat úplně vychladnout",
+          "casovac_min": 60
+        }
+      ]
+    },
+    {
+      "nazev": "Pečení koleček",
+      "cas": "asi 30 minut",
+      "ingredience": [],
+      "postup": [
+        {
+          "text": "Troubu přepnout na horní a spodní ohřev a zvýšit na 160 °C",
+          "casovac_min": null
+        },
+        {
+          "text": "Vychlazené těsto vyválet na 3–4 mm a vykrájet kolečka stejně velká jako kokosky",
+          "casovac_min": null
+        },
+        {
+          "text": "Péct na pečicím papíru asi 8 minut dozlatova",
+          "casovac_min": 8
+        },
+        {
+          "text": "Kolečka nechat úplně vychladnout",
+          "casovac_min": null
+        }
+      ]
+    },
+    {
+      "nazev": "Čokoládový krém",
+      "cas": "asi 30 minut",
+      "ingredience": [
+        {
+          "mnozstvi": "125",
+          "jednotka": "ml",
+          "nazev": "smetany ke šlehání"
+        },
+        {
+          "mnozstvi": "100",
+          "jednotka": "g",
+          "nazev": "tmavé čokolády (70 %), nalámané"
+        },
+        {
+          "mnozstvi": "250",
+          "jednotka": "g",
+          "nazev": "změklého másla"
+        },
+        {
+          "mnozstvi": "50",
+          "jednotka": "g",
+          "nazev": "moučkového cukru (nebo podle chuti)"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Smetanu přivést k varu, zalít s ní čokoládu, promíchat dohladka a nechat zchladnout na pokojovou teplotu",
+          "casovac_min": null
+        },
+        {
+          "text": "Máslo s moučkovým cukrem vyšlehat do pěny a po lžících zašlehat čokoládovou směs (obě musí mít stejnou pokojovou teplotu)",
+          "casovac_min": null
+        },
+        {
+          "text": "Pokud se krém srazí, na pár vteřin ho ohřát v mikrovlnce, až po okrajích mírně povolí, a znovu vyšlehat",
+          "casovac_min": null
+        },
+        {
+          "text": "Krém dát do sáčku s hladkou kulatou špičkou",
+          "casovac_min": null
+        }
+      ]
+    },
+    {
+      "nazev": "Dokončení",
+      "cas": "asi 45 minut",
+      "ingredience": [
+        {
+          "mnozstvi": "",
+          "jednotka": "",
+          "nazev": "brusinkový džem (nebo rybízová zavařenina)"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "lžička",
+          "nazev": "tuzemáku"
+        },
+        {
+          "mnozstvi": "",
+          "jednotka": "",
+          "nazev": "rozpuštěná čokoláda na ozdobení"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Po obvodu koleček nastříkat krém, do středu dát džem smíchaný s tuzemákem a přiklopit kokoskou",
+          "casovac_min": null
+        },
+        {
+          "text": "Dát na 15–20 minut do mrazáku, aby krém ztuhl",
+          "casovac_min": 15
+        },
+        {
+          "text": "Spodek namočit do rozpuštěné čokolády a nechat okapat na mřížce. Úspornější, ale pracnější je potřít čokoládu štětcem po obvodu",
+          "casovac_min": null
+        },
+        {
+          "text": "Hotové kokosky uchovávat v chladu",
+          "casovac_min": null
+        }
+      ]
+    }
+  ],
+  "tip": ""
+}

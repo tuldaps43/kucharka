@@ -1,0 +1,92 @@
+{
+  "slug": "maslova-veka",
+  "nazev": "Máslová veka",
+  "cas": "3 hodiny",
+  "porce": "2 veky",
+  "obtiznost": "střední",
+  "foto": "",
+  "ingredience": [
+    {
+      "mnozstvi": "500",
+      "jednotka": "g",
+      "nazev": "hladké pšeničné mouky"
+    },
+    {
+      "mnozstvi": "285",
+      "jednotka": "g",
+      "nazev": "mléka"
+    },
+    {
+      "mnozstvi": "60",
+      "jednotka": "g",
+      "nazev": "změklého másla"
+    },
+    {
+      "mnozstvi": "11",
+      "jednotka": "g",
+      "nazev": "soli"
+    },
+    {
+      "mnozstvi": "6",
+      "jednotka": "g",
+      "nazev": "instantních kvasnic (nebo 20 g čerstvého droždí)"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "vejce na potření"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "trocha oleje na vymazání mísy"
+    }
+  ],
+  "postup": [
+    {
+      "text": "V míse robota promíchat mouku, sůl a instantní kvasnice, teprve pak přidat mléko a máslo",
+      "casovac_min": null
+    },
+    {
+      "text": "Hnětat hákem asi 1 minutu na nejnižší otáčky",
+      "casovac_min": 1
+    },
+    {
+      "text": "Zvýšit na střední a hnětat 7 minut, dokud není těsto hladké, nelepivé a neoddělí se od mísy",
+      "casovac_min": 7
+    },
+    {
+      "text": "Krátce prohníst na pomoučené desce, dát do olejem vymazané mísy, přikrýt fólií a nechat asi 90 minut kynout na dvojnásobek",
+      "casovac_min": 90
+    },
+    {
+      "text": "Troubu předehřát na 180 °C",
+      "casovac_min": null
+    },
+    {
+      "text": "Těsto rozdělit na 2 díly a každý lehce zmáčknout do obdélníku",
+      "casovac_min": null
+    },
+    {
+      "text": "Horní okraj přeložit zhruba do třetiny a svár stisknout, totéž se spodním, pak přeložit levý a pravý okraj",
+      "casovac_min": null
+    },
+    {
+      "text": "Pevně srolovat do delší tenké veky, uzavřít svár a vyválet do kulata",
+      "casovac_min": null
+    },
+    {
+      "text": "Dát na plech s pečicím papírem, postříkat vodou, přikrýt a nechat 30–45 minut dokynout",
+      "casovac_min": 30
+    },
+    {
+      "text": "Potřít rozšlehaným vejcem a péct 30–35 minut",
+      "casovac_min": 30
+    },
+    {
+      "text": "Nechat na mřížce úplně vychladnout",
+      "casovac_min": null
+    }
+  ],
+  "tip": "Jednodušší tvarování: díl rozválet na tenkou placku, srolovat a vyválet do veky. Ve střídce ale mohou být vidět vrstvy."
+}

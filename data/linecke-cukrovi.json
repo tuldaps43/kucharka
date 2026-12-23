@@ -1,0 +1,76 @@
+{
+  "slug": "linecke-cukrovi",
+  "nazev": "Linecké cukroví",
+  "cas": "asi 2 hodiny a odležení přes noc",
+  "porce": "1 dávka",
+  "obtiznost": "snadná",
+  "foto": "",
+  "ingredience": [
+    {
+      "mnozstvi": "210",
+      "jednotka": "g",
+      "nazev": "hladké mouky"
+    },
+    {
+      "mnozstvi": "170",
+      "jednotka": "g",
+      "nazev": "másla"
+    },
+    {
+      "mnozstvi": "70",
+      "jednotka": "g",
+      "nazev": "moučkového cukru"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "vanilkový cukr"
+    },
+    {
+      "mnozstvi": "2",
+      "jednotka": "ks",
+      "nazev": "žloutky"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "kůra z BIO citronu"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "marmeláda na slepení"
+    }
+  ],
+  "postup": [
+    {
+      "text": "Na vál nasypat mouku, nastrouhat na ni máslo a přidat cukr, vanilkový cukr, žloutky a citronovou kůru",
+      "casovac_min": null
+    },
+    {
+      "text": "Rychle vypracovat hladké těsto a nechat v chladu odležet do druhého dne",
+      "casovac_min": null
+    },
+    {
+      "text": "Plech vyložit pečicím papírem a troubu předehřát na 180–190 °C",
+      "casovac_min": null
+    },
+    {
+      "text": "Vychlazené těsto vyválet na 3 mm a vykrájet tvary; polovině z nich vykrojit malý střed. Pokud těsto měkne a lepí, vrátit ho na chvíli do lednice",
+      "casovac_min": null
+    },
+    {
+      "text": "Péct 7–10 minut podle velikosti dorůžova a hlídat",
+      "casovac_min": 7
+    },
+    {
+      "text": "Po vychladnutí slepit marmeládou vždy plný díl s dílem s otvorem",
+      "casovac_min": null
+    },
+    {
+      "text": "Uchovávat v chladu a suchu v uzavřené dóze nebo krabici",
+      "casovac_min": null
+    }
+  ],
+  "tip": "Těsto má hodně másla, pracujte s ním dobře vychlazené. Někteří v komentářích doporučují jen 140 g másla (poměr 3 : 2 : 1)."
+}

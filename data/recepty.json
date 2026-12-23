@@ -1,5 +1,1233 @@
 [
   {
+    "slug": "domaci-laskonky",
+    "nazev": "Domácí laskonky",
+    "cas": "2 hodiny a tuhnutí krému přes noc",
+    "porce": "1 dávka",
+    "obtiznost": "střední",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "3",
+        "jednotka": "ks",
+        "nazev": "bílky"
+      },
+      {
+        "mnozstvi": "165",
+        "jednotka": "g",
+        "nazev": "cukru krupice"
+      },
+      {
+        "mnozstvi": "85",
+        "jednotka": "g",
+        "nazev": "ořechů (nebo kokosu)"
+      },
+      {
+        "mnozstvi": "50",
+        "jednotka": "g",
+        "nazev": "moučkového cukru"
+      },
+      {
+        "mnozstvi": "200",
+        "jednotka": "g",
+        "nazev": "cukru krupice"
+      },
+      {
+        "mnozstvi": "200",
+        "jednotka": "ml",
+        "nazev": "smetany ke šlehání"
+      }
+    ],
+    "postup": [
+      {
+        "text": "Troubu předehřát na 120 °C",
+        "casovac_min": null
+      },
+      {
+        "text": "Bílky s krupicovým cukrem šlehat v rendlíku v horké lázni asi 15 minut, dokud nevznikne opravdu tuhá pěna",
+        "casovac_min": 15
+      },
+      {
+        "text": "Nechat mírně zchladnout a vmíchat ořechy smíchané s moučkovým cukrem. Dál už nešlehat",
+        "casovac_min": null
+      },
+      {
+        "text": "Hmotu natřít přes šablonu na plech s pečicím papírem, uhladit, přebytek stáhnout a šablonu opatrně zvednout",
+        "casovac_min": null
+      },
+      {
+        "text": "Péct asi 15 minut při 120 °C",
+        "casovac_min": 15
+      },
+      {
+        "text": "Stáhnout na 80 °C a dosušit s otevřenými dvířky asi 30 minut, dokud nepůjdou lehce odloupnout od papíru",
+        "casovac_min": 30
+      },
+      {
+        "text": "V silnostěnné pánvi za stálého míchání rozehřát cukr",
+        "casovac_min": null
+      },
+      {
+        "text": "Jakmile začne karamelizovat, odstavit a asi po minutě zalít smetanou (nevadí, když není všechen cukr rozpuštěný)",
+        "casovac_min": 1
+      },
+      {
+        "text": "Pozor na popálení, směs prudce zpění. Dál zahřívat a míchat vařečkou, dokud se všechny žmolky nerozpustí",
+        "casovac_min": null
+      },
+      {
+        "text": "Hladký karamel přelít do misky a nechat do druhého dne ztuhnout",
+        "casovac_min": null
+      },
+      {
+        "text": "Ztuhlý karamelový základ našlehat (pro větší množství ho lze zašlehat do další našlehané smetany)",
+        "casovac_min": null
+      },
+      {
+        "text": "Laskonky slepit krémem po dvou",
+        "casovac_min": null
+      },
+      {
+        "text": "Případně ozdobit rozehřátou čokoládou",
+        "casovac_min": null
+      }
+    ],
+    "casy": [
+      {
+        "popis": "Příprava",
+        "hodnota": "1 hodina"
+      },
+      {
+        "popis": "Pečení a sušení",
+        "hodnota": "asi 1 hodina"
+      },
+      {
+        "popis": "Tuhnutí krému",
+        "hodnota": "do druhého dne"
+      }
+    ],
+    "casti": [
+      {
+        "nazev": "Korpusy",
+        "cas": "asi 1 a půl hodiny",
+        "ingredience": [
+          {
+            "mnozstvi": "3",
+            "jednotka": "ks",
+            "nazev": "bílky"
+          },
+          {
+            "mnozstvi": "165",
+            "jednotka": "g",
+            "nazev": "cukru krupice"
+          },
+          {
+            "mnozstvi": "85",
+            "jednotka": "g",
+            "nazev": "ořechů (nebo kokosu)"
+          },
+          {
+            "mnozstvi": "50",
+            "jednotka": "g",
+            "nazev": "moučkového cukru"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Troubu předehřát na 120 °C",
+            "casovac_min": null
+          },
+          {
+            "text": "Bílky s krupicovým cukrem šlehat v rendlíku v horké lázni asi 15 minut, dokud nevznikne opravdu tuhá pěna",
+            "casovac_min": 15
+          },
+          {
+            "text": "Nechat mírně zchladnout a vmíchat ořechy smíchané s moučkovým cukrem. Dál už nešlehat",
+            "casovac_min": null
+          },
+          {
+            "text": "Hmotu natřít přes šablonu na plech s pečicím papírem, uhladit, přebytek stáhnout a šablonu opatrně zvednout",
+            "casovac_min": null
+          },
+          {
+            "text": "Péct asi 15 minut při 120 °C",
+            "casovac_min": 15
+          },
+          {
+            "text": "Stáhnout na 80 °C a dosušit s otevřenými dvířky asi 30 minut, dokud nepůjdou lehce odloupnout od papíru",
+            "casovac_min": 30
+          }
+        ]
+      },
+      {
+        "nazev": "Karamelový krém",
+        "cas": "asi 30 minut a tuhnutí do druhého dne",
+        "ingredience": [
+          {
+            "mnozstvi": "200",
+            "jednotka": "g",
+            "nazev": "cukru krupice"
+          },
+          {
+            "mnozstvi": "200",
+            "jednotka": "ml",
+            "nazev": "smetany ke šlehání"
+          }
+        ],
+        "postup": [
+          {
+            "text": "V silnostěnné pánvi za stálého míchání rozehřát cukr",
+            "casovac_min": null
+          },
+          {
+            "text": "Jakmile začne karamelizovat, odstavit a asi po minutě zalít smetanou (nevadí, když není všechen cukr rozpuštěný)",
+            "casovac_min": 1
+          },
+          {
+            "text": "Pozor na popálení, směs prudce zpění. Dál zahřívat a míchat vařečkou, dokud se všechny žmolky nerozpustí",
+            "casovac_min": null
+          },
+          {
+            "text": "Hladký karamel přelít do misky a nechat do druhého dne ztuhnout",
+            "casovac_min": null
+          }
+        ]
+      },
+      {
+        "nazev": "Dokončení",
+        "cas": "asi 20 minut",
+        "ingredience": [],
+        "postup": [
+          {
+            "text": "Ztuhlý karamelový základ našlehat (pro větší množství ho lze zašlehat do další našlehané smetany)",
+            "casovac_min": null
+          },
+          {
+            "text": "Laskonky slepit krémem po dvou",
+            "casovac_min": null
+          },
+          {
+            "text": "Případně ozdobit rozehřátou čokoládou",
+            "casovac_min": null
+          }
+        ]
+      }
+    ],
+    "tip": "Korpusy lze upéct do zásoby, krém si připravit den předem. Místo ořechů jde použít kokos, nebo těsto rozdělit a udělat obě varianty."
+  },
+  {
+    "slug": "domaci-vanocka",
+    "nazev": "Domácí vánočka",
+    "cas": "asi 4 a půl hodiny",
+    "porce": "1 velká vánočka",
+    "obtiznost": "náročná",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "600",
+        "jednotka": "g",
+        "nazev": "hladké mouky"
+      },
+      {
+        "mnozstvi": "140",
+        "jednotka": "g",
+        "nazev": "cukru krupice (z toho 50 g do kvásku)"
+      },
+      {
+        "mnozstvi": "250",
+        "jednotka": "ml",
+        "nazev": "teplého plnotučného mléka (dle potřeby)"
+      },
+      {
+        "mnozstvi": "30",
+        "jednotka": "g",
+        "nazev": "čerstvého droždí"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "vejce"
+      },
+      {
+        "mnozstvi": "120",
+        "jednotka": "g",
+        "nazev": "změklého másla"
+      },
+      {
+        "mnozstvi": "50",
+        "jednotka": "g",
+        "nazev": "rozinek"
+      },
+      {
+        "mnozstvi": "25",
+        "jednotka": "g",
+        "nazev": "sekaných mandlí"
+      },
+      {
+        "mnozstvi": "1/2",
+        "jednotka": "lžičky",
+        "nazev": "soli (rovné)"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "špetka",
+        "nazev": "muškátového oříšku"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "lžička",
+        "nazev": "nastrouhané citronové kůry (nebo citronové aroma)"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "vejce"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "lžíce",
+        "nazev": "vody"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "plátky mandlí"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "moučkový cukr na poprášení"
+      }
+    ],
+    "postup": [
+      {
+        "text": "Droždí utřít s 50 g cukru dotekuta, přidat asi 100 ml teplého mléka a nechat vzejít kvásek (15–20 minut)",
+        "casovac_min": 15
+      },
+      {
+        "text": "V míse smíchat vejce, změklé máslo, zbylý cukr, sůl, muškátový oříšek a citronovou kůru",
+        "casovac_min": null
+      },
+      {
+        "text": "Střídavě přidávat mouku, kvásek a zbylé teplé mléko a vypracovat hladké, pružné těsto, které se nelepí na mísu. Podle potřeby přidat mouku nebo po troškách mléko",
+        "casovac_min": null
+      },
+      {
+        "text": "Těsto zakrýt utěrkou a nechat kynout 1 hodinu",
+        "casovac_min": 60
+      },
+      {
+        "text": "Zapracovat rozinky a sekané mandle, těsto prohníst a nechat kynout další 1 hodinu",
+        "casovac_min": 60
+      },
+      {
+        "text": "Plech vyložit pečicím papírem",
+        "casovac_min": null
+      },
+      {
+        "text": "Vykynuté těsto prohníst, rozdělit na 9 stejných dílů a vyválet stejně dlouhé prameny",
+        "casovac_min": null
+      },
+      {
+        "text": "Přímo na plechu poskládat vánočku: nejdřív cop ze 4 pramenů, na něj cop ze 3 a nahoru cop ze 2 pramenů. Každé patro dobře přimáčknout a spojit",
+        "casovac_min": null
+      },
+      {
+        "text": "Propíchnout třemi špejlemi, aby se patra nesesunula",
+        "casovac_min": null
+      },
+      {
+        "text": "Zakrýt utěrkou a nechat na plechu kynout asi 45 minut",
+        "casovac_min": 45
+      },
+      {
+        "text": "Troubu předehřát na 160 °C",
+        "casovac_min": null
+      },
+      {
+        "text": "Vánočku opatrně potřít vejcem rozšlehaným s vodou a posypat plátky mandlí",
+        "casovac_min": null
+      },
+      {
+        "text": "Péct asi 45 minut",
+        "casovac_min": 45
+      },
+      {
+        "text": "Po upečení poprášit moučkovým cukrem",
+        "casovac_min": null
+      }
+    ],
+    "casy": [
+      {
+        "popis": "Příprava",
+        "hodnota": "40 minut"
+      },
+      {
+        "popis": "Kynutí",
+        "hodnota": "asi 3 hodiny"
+      },
+      {
+        "popis": "Pečení",
+        "hodnota": "45 minut"
+      }
+    ],
+    "casti": [
+      {
+        "nazev": "Těsto",
+        "cas": "asi 2 a půl hodiny",
+        "ingredience": [
+          {
+            "mnozstvi": "600",
+            "jednotka": "g",
+            "nazev": "hladké mouky"
+          },
+          {
+            "mnozstvi": "140",
+            "jednotka": "g",
+            "nazev": "cukru krupice (z toho 50 g do kvásku)"
+          },
+          {
+            "mnozstvi": "250",
+            "jednotka": "ml",
+            "nazev": "teplého plnotučného mléka (dle potřeby)"
+          },
+          {
+            "mnozstvi": "30",
+            "jednotka": "g",
+            "nazev": "čerstvého droždí"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "vejce"
+          },
+          {
+            "mnozstvi": "120",
+            "jednotka": "g",
+            "nazev": "změklého másla"
+          },
+          {
+            "mnozstvi": "50",
+            "jednotka": "g",
+            "nazev": "rozinek"
+          },
+          {
+            "mnozstvi": "25",
+            "jednotka": "g",
+            "nazev": "sekaných mandlí"
+          },
+          {
+            "mnozstvi": "1/2",
+            "jednotka": "lžičky",
+            "nazev": "soli (rovné)"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "špetka",
+            "nazev": "muškátového oříšku"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "lžička",
+            "nazev": "nastrouhané citronové kůry (nebo citronové aroma)"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Droždí utřít s 50 g cukru dotekuta, přidat asi 100 ml teplého mléka a nechat vzejít kvásek (15–20 minut)",
+            "casovac_min": 15
+          },
+          {
+            "text": "V míse smíchat vejce, změklé máslo, zbylý cukr, sůl, muškátový oříšek a citronovou kůru",
+            "casovac_min": null
+          },
+          {
+            "text": "Střídavě přidávat mouku, kvásek a zbylé teplé mléko a vypracovat hladké, pružné těsto, které se nelepí na mísu. Podle potřeby přidat mouku nebo po troškách mléko",
+            "casovac_min": null
+          },
+          {
+            "text": "Těsto zakrýt utěrkou a nechat kynout 1 hodinu",
+            "casovac_min": 60
+          },
+          {
+            "text": "Zapracovat rozinky a sekané mandle, těsto prohníst a nechat kynout další 1 hodinu",
+            "casovac_min": 60
+          }
+        ]
+      },
+      {
+        "nazev": "Pletení a pečení",
+        "cas": "asi 2 hodiny",
+        "ingredience": [
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "vejce"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "lžíce",
+            "nazev": "vody"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "plátky mandlí"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "moučkový cukr na poprášení"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Plech vyložit pečicím papírem",
+            "casovac_min": null
+          },
+          {
+            "text": "Vykynuté těsto prohníst, rozdělit na 9 stejných dílů a vyválet stejně dlouhé prameny",
+            "casovac_min": null
+          },
+          {
+            "text": "Přímo na plechu poskládat vánočku: nejdřív cop ze 4 pramenů, na něj cop ze 3 a nahoru cop ze 2 pramenů. Každé patro dobře přimáčknout a spojit",
+            "casovac_min": null
+          },
+          {
+            "text": "Propíchnout třemi špejlemi, aby se patra nesesunula",
+            "casovac_min": null
+          },
+          {
+            "text": "Zakrýt utěrkou a nechat na plechu kynout asi 45 minut",
+            "casovac_min": 45
+          },
+          {
+            "text": "Troubu předehřát na 160 °C",
+            "casovac_min": null
+          },
+          {
+            "text": "Vánočku opatrně potřít vejcem rozšlehaným s vodou a posypat plátky mandlí",
+            "casovac_min": null
+          },
+          {
+            "text": "Péct asi 45 minut",
+            "casovac_min": 45
+          },
+          {
+            "text": "Po upečení poprášit moučkovým cukrem",
+            "casovac_min": null
+          }
+        ]
+      }
+    ],
+    "tip": "Vánočka je z této dávky hodně velká. Z poloviční dávky stačí péct asi 35 minut (podle komentáře u receptu)."
+  },
+  {
+    "slug": "iselske-orechove-dorticky",
+    "nazev": "Išelské ořechové dortíčky",
+    "cas": "asi 2 hodiny a odležení",
+    "porce": "asi 30 ks",
+    "obtiznost": "střední",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "140",
+        "jednotka": "g",
+        "nazev": "hladké mouky"
+      },
+      {
+        "mnozstvi": "10",
+        "jednotka": "g",
+        "nazev": "kakaa (přírodního či holandského)"
+      },
+      {
+        "mnozstvi": "50",
+        "jednotka": "g",
+        "nazev": "moučkového cukru"
+      },
+      {
+        "mnozstvi": "25",
+        "jednotka": "g",
+        "nazev": "mletých vlašských ořechů"
+      },
+      {
+        "mnozstvi": "100",
+        "jednotka": "g",
+        "nazev": "másla (jen lehce povoleného)"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "žloutek"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "špetka",
+        "nazev": "skořice"
+      },
+      {
+        "mnozstvi": "50",
+        "jednotka": "g",
+        "nazev": "mletých vlašských ořechů"
+      },
+      {
+        "mnozstvi": "50",
+        "jednotka": "g",
+        "nazev": "moučkového cukru"
+      },
+      {
+        "mnozstvi": "50",
+        "jednotka": "g",
+        "nazev": "změklého másla"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "lžíce",
+        "nazev": "rumu (pár lžic, podle chuti)"
+      },
+      {
+        "mnozstvi": "100",
+        "jednotka": "g",
+        "nazev": "hořké čokolády (50–60 %)"
+      },
+      {
+        "mnozstvi": "10–15",
+        "jednotka": "g",
+        "nazev": "kakaového másla"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "půlky vlašských ořechů"
+      }
+    ],
+    "postup": [
+      {
+        "text": "Do mísy prosít mouku, kakao, skořici a cukr, přidat ořechy, máslo a žloutek a vypracovat těsto (v robotu plochou metlou)",
+        "casovac_min": null
+      },
+      {
+        "text": "Zabalit do fólie a nechat několik hodin, ideálně přes noc, odležet v chladu",
+        "casovac_min": null
+      },
+      {
+        "text": "Troubu předehřát na 180 °C, horký vzduch",
+        "casovac_min": null
+      },
+      {
+        "text": "Na lehce pomoučněné ploše vyválet těsto na 4 mm a vykrojit kolečka o průměru 4 cm",
+        "casovac_min": null
+      },
+      {
+        "text": "Péct na plechu s pečicím papírem asi 8–10 minut",
+        "casovac_min": 8
+      },
+      {
+        "text": "Nechat úplně vychladnout",
+        "casovac_min": null
+      },
+      {
+        "text": "Máslo utřít s cukrem a rumem do pěny, rum přidávat postupně, aby se krém nesrazil",
+        "casovac_min": null
+      },
+      {
+        "text": "Vmíchat mleté ořechy",
+        "casovac_min": null
+      },
+      {
+        "text": "Sáčkem nanést náplň na polovinu koleček, přiklopit druhými a lehce přimáčknout",
+        "casovac_min": null
+      },
+      {
+        "text": "Dát do chladu ztuhnout",
+        "casovac_min": null
+      },
+      {
+        "text": "Rozpustit asi dvě třetiny čokolády, přidat kakaové máslo a zbylou třetinu a míchat do úplného rozpuštění",
+        "casovac_min": null
+      },
+      {
+        "text": "Postupně namáčet polovinu každého slepeného dortíčku",
+        "casovac_min": null
+      },
+      {
+        "text": "Než poleva ztuhne, ozdobit půlkou ořechu",
+        "casovac_min": null
+      },
+      {
+        "text": "Nechat v chladu několik dní rozležet",
+        "casovac_min": null
+      }
+    ],
+    "casy": [
+      {
+        "popis": "Odležení těsta",
+        "hodnota": "několik hodin, ideálně přes noc"
+      },
+      {
+        "popis": "Pečení",
+        "hodnota": "8 až 10 minut na plech"
+      },
+      {
+        "popis": "Rozležení hotových",
+        "hodnota": "několik dní"
+      }
+    ],
+    "casti": [
+      {
+        "nazev": "Kakaové těsto",
+        "cas": "několik hodin až přes noc",
+        "ingredience": [
+          {
+            "mnozstvi": "140",
+            "jednotka": "g",
+            "nazev": "hladké mouky"
+          },
+          {
+            "mnozstvi": "10",
+            "jednotka": "g",
+            "nazev": "kakaa (přírodního či holandského)"
+          },
+          {
+            "mnozstvi": "50",
+            "jednotka": "g",
+            "nazev": "moučkového cukru"
+          },
+          {
+            "mnozstvi": "25",
+            "jednotka": "g",
+            "nazev": "mletých vlašských ořechů"
+          },
+          {
+            "mnozstvi": "100",
+            "jednotka": "g",
+            "nazev": "másla (jen lehce povoleného)"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "žloutek"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "špetka",
+            "nazev": "skořice"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Do mísy prosít mouku, kakao, skořici a cukr, přidat ořechy, máslo a žloutek a vypracovat těsto (v robotu plochou metlou)",
+            "casovac_min": null
+          },
+          {
+            "text": "Zabalit do fólie a nechat několik hodin, ideálně přes noc, odležet v chladu",
+            "casovac_min": null
+          },
+          {
+            "text": "Troubu předehřát na 180 °C, horký vzduch",
+            "casovac_min": null
+          },
+          {
+            "text": "Na lehce pomoučněné ploše vyválet těsto na 4 mm a vykrojit kolečka o průměru 4 cm",
+            "casovac_min": null
+          },
+          {
+            "text": "Péct na plechu s pečicím papírem asi 8–10 minut",
+            "casovac_min": 8
+          },
+          {
+            "text": "Nechat úplně vychladnout",
+            "casovac_min": null
+          }
+        ]
+      },
+      {
+        "nazev": "Ořechová náplň",
+        "cas": "asi 20 minut",
+        "ingredience": [
+          {
+            "mnozstvi": "50",
+            "jednotka": "g",
+            "nazev": "mletých vlašských ořechů"
+          },
+          {
+            "mnozstvi": "50",
+            "jednotka": "g",
+            "nazev": "moučkového cukru"
+          },
+          {
+            "mnozstvi": "50",
+            "jednotka": "g",
+            "nazev": "změklého másla"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "lžíce",
+            "nazev": "rumu (pár lžic, podle chuti)"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Máslo utřít s cukrem a rumem do pěny, rum přidávat postupně, aby se krém nesrazil",
+            "casovac_min": null
+          },
+          {
+            "text": "Vmíchat mleté ořechy",
+            "casovac_min": null
+          },
+          {
+            "text": "Sáčkem nanést náplň na polovinu koleček, přiklopit druhými a lehce přimáčknout",
+            "casovac_min": null
+          },
+          {
+            "text": "Dát do chladu ztuhnout",
+            "casovac_min": null
+          }
+        ]
+      },
+      {
+        "nazev": "Dokončení",
+        "cas": "asi 30 minut a několik dní odležení",
+        "ingredience": [
+          {
+            "mnozstvi": "100",
+            "jednotka": "g",
+            "nazev": "hořké čokolády (50–60 %)"
+          },
+          {
+            "mnozstvi": "10–15",
+            "jednotka": "g",
+            "nazev": "kakaového másla"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "půlky vlašských ořechů"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Rozpustit asi dvě třetiny čokolády, přidat kakaové máslo a zbylou třetinu a míchat do úplného rozpuštění",
+            "casovac_min": null
+          },
+          {
+            "text": "Postupně namáčet polovinu každého slepeného dortíčku",
+            "casovac_min": null
+          },
+          {
+            "text": "Než poleva ztuhne, ozdobit půlkou ořechu",
+            "casovac_min": null
+          },
+          {
+            "text": "Nechat v chladu několik dní rozležet",
+            "casovac_min": null
+          }
+        ]
+      }
+    ],
+    "tip": "Podle autorky vydrží asi 14 dní, proto je plní až těsně před svátky. Kakaové máslo lze nahradit kokosovým olejem."
+  },
+  {
+    "slug": "kokosky-de-luxe",
+    "nazev": "Kokosky de luxe",
+    "cas": "asi 4 hodiny",
+    "porce": "cca 4 plechy",
+    "obtiznost": "náročná",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "150",
+        "jednotka": "g",
+        "nazev": "másla pokojové teploty, na kostičky"
+      },
+      {
+        "mnozstvi": "95",
+        "jednotka": "g",
+        "nazev": "moučkového cukru"
+      },
+      {
+        "mnozstvi": "40",
+        "jednotka": "g",
+        "nazev": "strouhaného kokosu"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "špetka",
+        "nazev": "soli"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "vejce"
+      },
+      {
+        "mnozstvi": "280",
+        "jednotka": "g",
+        "nazev": "hladké mouky"
+      },
+      {
+        "mnozstvi": "5",
+        "jednotka": "ks",
+        "nazev": "bílků"
+      },
+      {
+        "mnozstvi": "300",
+        "jednotka": "g",
+        "nazev": "krupicového cukru"
+      },
+      {
+        "mnozstvi": "150",
+        "jednotka": "g",
+        "nazev": "strouhaného kokosu (přidávat postupně)"
+      },
+      {
+        "mnozstvi": "125",
+        "jednotka": "ml",
+        "nazev": "smetany ke šlehání"
+      },
+      {
+        "mnozstvi": "100",
+        "jednotka": "g",
+        "nazev": "tmavé čokolády (70 %), nalámané"
+      },
+      {
+        "mnozstvi": "250",
+        "jednotka": "g",
+        "nazev": "změklého másla"
+      },
+      {
+        "mnozstvi": "50",
+        "jednotka": "g",
+        "nazev": "moučkového cukru (nebo podle chuti)"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "brusinkový džem (nebo rybízová zavařenina)"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "lžička",
+        "nazev": "tuzemáku"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "rozpuštěná čokoláda na ozdobení"
+      }
+    ],
+    "postup": [
+      {
+        "text": "Máslo v robotu vyšlehat dohladka a do nadýchana",
+        "casovac_min": null
+      },
+      {
+        "text": "Přidat moučkový cukr, kokos a sůl, nakonec vejce a prosátou mouku a zpracovat soudržné těsto",
+        "casovac_min": null
+      },
+      {
+        "text": "Těsto zabalit do potravinářské fólie a nechat 1 hodinu chladit v lednici",
+        "casovac_min": 60
+      },
+      {
+        "text": "Bílky s cukrem šlehat v misce nad vodní lázní, dokud se cukr úplně nerozpustí",
+        "casovac_min": null
+      },
+      {
+        "text": "Mimo lázeň došlehat do pevného lesklého sněhu",
+        "casovac_min": null
+      },
+      {
+        "text": "Stěrkou opatrně po částech vmíchat kokos (podle jeho savosti nemusí být potřeba všechen)",
+        "casovac_min": null
+      },
+      {
+        "text": "Troubu předehřát na 100 °C, horký vzduch",
+        "casovac_min": null
+      },
+      {
+        "text": "Sáčkem s hladkou kulatou špičkou nastříkat malé kokosky na plech s pečicím papírem",
+        "casovac_min": null
+      },
+      {
+        "text": "Sušit 60–90 minut, dokud neztuhnou a lehce nezrůžoví, pak nechat úplně vychladnout",
+        "casovac_min": 60
+      },
+      {
+        "text": "Troubu přepnout na horní a spodní ohřev a zvýšit na 160 °C",
+        "casovac_min": null
+      },
+      {
+        "text": "Vychlazené těsto vyválet na 3–4 mm a vykrájet kolečka stejně velká jako kokosky",
+        "casovac_min": null
+      },
+      {
+        "text": "Péct na pečicím papíru asi 8 minut dozlatova",
+        "casovac_min": 8
+      },
+      {
+        "text": "Kolečka nechat úplně vychladnout",
+        "casovac_min": null
+      },
+      {
+        "text": "Smetanu přivést k varu, zalít s ní čokoládu, promíchat dohladka a nechat zchladnout na pokojovou teplotu",
+        "casovac_min": null
+      },
+      {
+        "text": "Máslo s moučkovým cukrem vyšlehat do pěny a po lžících zašlehat čokoládovou směs (obě musí mít stejnou pokojovou teplotu)",
+        "casovac_min": null
+      },
+      {
+        "text": "Pokud se krém srazí, na pár vteřin ho ohřát v mikrovlnce, až po okrajích mírně povolí, a znovu vyšlehat",
+        "casovac_min": null
+      },
+      {
+        "text": "Krém dát do sáčku s hladkou kulatou špičkou",
+        "casovac_min": null
+      },
+      {
+        "text": "Po obvodu koleček nastříkat krém, do středu dát džem smíchaný s tuzemákem a přiklopit kokoskou",
+        "casovac_min": null
+      },
+      {
+        "text": "Dát na 15–20 minut do mrazáku, aby krém ztuhl",
+        "casovac_min": 15
+      },
+      {
+        "text": "Spodek namočit do rozpuštěné čokolády a nechat okapat na mřížce. Úspornější, ale pracnější je potřít čokoládu štětcem po obvodu",
+        "casovac_min": null
+      },
+      {
+        "text": "Hotové kokosky uchovávat v chladu",
+        "casovac_min": null
+      }
+    ],
+    "casy": [
+      {
+        "popis": "Chlazení těsta",
+        "hodnota": "1 hodina"
+      },
+      {
+        "popis": "Sušení kokosek",
+        "hodnota": "60 až 90 minut"
+      },
+      {
+        "popis": "Pečení koleček",
+        "hodnota": "8 minut na plech"
+      },
+      {
+        "popis": "Tuhnutí krému",
+        "hodnota": "15 až 20 minut"
+      }
+    ],
+    "casti": [
+      {
+        "nazev": "Kokosová kolečka",
+        "cas": "asi 1 a půl hodiny",
+        "ingredience": [
+          {
+            "mnozstvi": "150",
+            "jednotka": "g",
+            "nazev": "másla pokojové teploty, na kostičky"
+          },
+          {
+            "mnozstvi": "95",
+            "jednotka": "g",
+            "nazev": "moučkového cukru"
+          },
+          {
+            "mnozstvi": "40",
+            "jednotka": "g",
+            "nazev": "strouhaného kokosu"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "špetka",
+            "nazev": "soli"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "vejce"
+          },
+          {
+            "mnozstvi": "280",
+            "jednotka": "g",
+            "nazev": "hladké mouky"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Máslo v robotu vyšlehat dohladka a do nadýchana",
+            "casovac_min": null
+          },
+          {
+            "text": "Přidat moučkový cukr, kokos a sůl, nakonec vejce a prosátou mouku a zpracovat soudržné těsto",
+            "casovac_min": null
+          },
+          {
+            "text": "Těsto zabalit do potravinářské fólie a nechat 1 hodinu chladit v lednici",
+            "casovac_min": 60
+          }
+        ]
+      },
+      {
+        "nazev": "Kokosky",
+        "cas": "asi 2 hodiny",
+        "ingredience": [
+          {
+            "mnozstvi": "5",
+            "jednotka": "ks",
+            "nazev": "bílků"
+          },
+          {
+            "mnozstvi": "300",
+            "jednotka": "g",
+            "nazev": "krupicového cukru"
+          },
+          {
+            "mnozstvi": "150",
+            "jednotka": "g",
+            "nazev": "strouhaného kokosu (přidávat postupně)"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Bílky s cukrem šlehat v misce nad vodní lázní, dokud se cukr úplně nerozpustí",
+            "casovac_min": null
+          },
+          {
+            "text": "Mimo lázeň došlehat do pevného lesklého sněhu",
+            "casovac_min": null
+          },
+          {
+            "text": "Stěrkou opatrně po částech vmíchat kokos (podle jeho savosti nemusí být potřeba všechen)",
+            "casovac_min": null
+          },
+          {
+            "text": "Troubu předehřát na 100 °C, horký vzduch",
+            "casovac_min": null
+          },
+          {
+            "text": "Sáčkem s hladkou kulatou špičkou nastříkat malé kokosky na plech s pečicím papírem",
+            "casovac_min": null
+          },
+          {
+            "text": "Sušit 60–90 minut, dokud neztuhnou a lehce nezrůžoví, pak nechat úplně vychladnout",
+            "casovac_min": 60
+          }
+        ]
+      },
+      {
+        "nazev": "Pečení koleček",
+        "cas": "asi 30 minut",
+        "ingredience": [],
+        "postup": [
+          {
+            "text": "Troubu přepnout na horní a spodní ohřev a zvýšit na 160 °C",
+            "casovac_min": null
+          },
+          {
+            "text": "Vychlazené těsto vyválet na 3–4 mm a vykrájet kolečka stejně velká jako kokosky",
+            "casovac_min": null
+          },
+          {
+            "text": "Péct na pečicím papíru asi 8 minut dozlatova",
+            "casovac_min": 8
+          },
+          {
+            "text": "Kolečka nechat úplně vychladnout",
+            "casovac_min": null
+          }
+        ]
+      },
+      {
+        "nazev": "Čokoládový krém",
+        "cas": "asi 30 minut",
+        "ingredience": [
+          {
+            "mnozstvi": "125",
+            "jednotka": "ml",
+            "nazev": "smetany ke šlehání"
+          },
+          {
+            "mnozstvi": "100",
+            "jednotka": "g",
+            "nazev": "tmavé čokolády (70 %), nalámané"
+          },
+          {
+            "mnozstvi": "250",
+            "jednotka": "g",
+            "nazev": "změklého másla"
+          },
+          {
+            "mnozstvi": "50",
+            "jednotka": "g",
+            "nazev": "moučkového cukru (nebo podle chuti)"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Smetanu přivést k varu, zalít s ní čokoládu, promíchat dohladka a nechat zchladnout na pokojovou teplotu",
+            "casovac_min": null
+          },
+          {
+            "text": "Máslo s moučkovým cukrem vyšlehat do pěny a po lžících zašlehat čokoládovou směs (obě musí mít stejnou pokojovou teplotu)",
+            "casovac_min": null
+          },
+          {
+            "text": "Pokud se krém srazí, na pár vteřin ho ohřát v mikrovlnce, až po okrajích mírně povolí, a znovu vyšlehat",
+            "casovac_min": null
+          },
+          {
+            "text": "Krém dát do sáčku s hladkou kulatou špičkou",
+            "casovac_min": null
+          }
+        ]
+      },
+      {
+        "nazev": "Dokončení",
+        "cas": "asi 45 minut",
+        "ingredience": [
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "brusinkový džem (nebo rybízová zavařenina)"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "lžička",
+            "nazev": "tuzemáku"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "rozpuštěná čokoláda na ozdobení"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Po obvodu koleček nastříkat krém, do středu dát džem smíchaný s tuzemákem a přiklopit kokoskou",
+            "casovac_min": null
+          },
+          {
+            "text": "Dát na 15–20 minut do mrazáku, aby krém ztuhl",
+            "casovac_min": 15
+          },
+          {
+            "text": "Spodek namočit do rozpuštěné čokolády a nechat okapat na mřížce. Úspornější, ale pracnější je potřít čokoládu štětcem po obvodu",
+            "casovac_min": null
+          },
+          {
+            "text": "Hotové kokosky uchovávat v chladu",
+            "casovac_min": null
+          }
+        ]
+      }
+    ],
+    "tip": ""
+  },
+  {
     "slug": "kureci-tikka-masala",
     "nazev": "Kuřecí Tikka Masala",
     "cas": "2 až 12 hodin",
@@ -507,6 +1735,348 @@
     "tip": ""
   },
   {
+    "slug": "linecke-cukrovi",
+    "nazev": "Linecké cukroví",
+    "cas": "asi 2 hodiny a odležení přes noc",
+    "porce": "1 dávka",
+    "obtiznost": "snadná",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "210",
+        "jednotka": "g",
+        "nazev": "hladké mouky"
+      },
+      {
+        "mnozstvi": "170",
+        "jednotka": "g",
+        "nazev": "másla"
+      },
+      {
+        "mnozstvi": "70",
+        "jednotka": "g",
+        "nazev": "moučkového cukru"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "vanilkový cukr"
+      },
+      {
+        "mnozstvi": "2",
+        "jednotka": "ks",
+        "nazev": "žloutky"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "kůra z BIO citronu"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "marmeláda na slepení"
+      }
+    ],
+    "postup": [
+      {
+        "text": "Na vál nasypat mouku, nastrouhat na ni máslo a přidat cukr, vanilkový cukr, žloutky a citronovou kůru",
+        "casovac_min": null
+      },
+      {
+        "text": "Rychle vypracovat hladké těsto a nechat v chladu odležet do druhého dne",
+        "casovac_min": null
+      },
+      {
+        "text": "Plech vyložit pečicím papírem a troubu předehřát na 180–190 °C",
+        "casovac_min": null
+      },
+      {
+        "text": "Vychlazené těsto vyválet na 3 mm a vykrájet tvary; polovině z nich vykrojit malý střed. Pokud těsto měkne a lepí, vrátit ho na chvíli do lednice",
+        "casovac_min": null
+      },
+      {
+        "text": "Péct 7–10 minut podle velikosti dorůžova a hlídat",
+        "casovac_min": 7
+      },
+      {
+        "text": "Po vychladnutí slepit marmeládou vždy plný díl s dílem s otvorem",
+        "casovac_min": null
+      },
+      {
+        "text": "Uchovávat v chladu a suchu v uzavřené dóze nebo krabici",
+        "casovac_min": null
+      }
+    ],
+    "casy": [
+      {
+        "popis": "Celkem",
+        "hodnota": "asi 2 hodiny a odležení přes noc"
+      }
+    ],
+    "casti": [
+      {
+        "nazev": "Hlavní část",
+        "cas": "asi 2 hodiny a odležení přes noc",
+        "ingredience": [
+          {
+            "mnozstvi": "210",
+            "jednotka": "g",
+            "nazev": "hladké mouky"
+          },
+          {
+            "mnozstvi": "170",
+            "jednotka": "g",
+            "nazev": "másla"
+          },
+          {
+            "mnozstvi": "70",
+            "jednotka": "g",
+            "nazev": "moučkového cukru"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "vanilkový cukr"
+          },
+          {
+            "mnozstvi": "2",
+            "jednotka": "ks",
+            "nazev": "žloutky"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "kůra z BIO citronu"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "marmeláda na slepení"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Na vál nasypat mouku, nastrouhat na ni máslo a přidat cukr, vanilkový cukr, žloutky a citronovou kůru",
+            "casovac_min": null
+          },
+          {
+            "text": "Rychle vypracovat hladké těsto a nechat v chladu odležet do druhého dne",
+            "casovac_min": null
+          },
+          {
+            "text": "Plech vyložit pečicím papírem a troubu předehřát na 180–190 °C",
+            "casovac_min": null
+          },
+          {
+            "text": "Vychlazené těsto vyválet na 3 mm a vykrájet tvary; polovině z nich vykrojit malý střed. Pokud těsto měkne a lepí, vrátit ho na chvíli do lednice",
+            "casovac_min": null
+          },
+          {
+            "text": "Péct 7–10 minut podle velikosti dorůžova a hlídat",
+            "casovac_min": 7
+          },
+          {
+            "text": "Po vychladnutí slepit marmeládou vždy plný díl s dílem s otvorem",
+            "casovac_min": null
+          },
+          {
+            "text": "Uchovávat v chladu a suchu v uzavřené dóze nebo krabici",
+            "casovac_min": null
+          }
+        ]
+      }
+    ],
+    "tip": "Těsto má hodně másla, pracujte s ním dobře vychlazené. Někteří v komentářích doporučují jen 140 g másla (poměr 3 : 2 : 1)."
+  },
+  {
+    "slug": "maslova-veka",
+    "nazev": "Máslová veka",
+    "cas": "3 hodiny",
+    "porce": "2 veky",
+    "obtiznost": "střední",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "500",
+        "jednotka": "g",
+        "nazev": "hladké pšeničné mouky"
+      },
+      {
+        "mnozstvi": "285",
+        "jednotka": "g",
+        "nazev": "mléka"
+      },
+      {
+        "mnozstvi": "60",
+        "jednotka": "g",
+        "nazev": "změklého másla"
+      },
+      {
+        "mnozstvi": "11",
+        "jednotka": "g",
+        "nazev": "soli"
+      },
+      {
+        "mnozstvi": "6",
+        "jednotka": "g",
+        "nazev": "instantních kvasnic (nebo 20 g čerstvého droždí)"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "vejce na potření"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "trocha oleje na vymazání mísy"
+      }
+    ],
+    "postup": [
+      {
+        "text": "V míse robota promíchat mouku, sůl a instantní kvasnice, teprve pak přidat mléko a máslo",
+        "casovac_min": null
+      },
+      {
+        "text": "Hnětat hákem asi 1 minutu na nejnižší otáčky",
+        "casovac_min": 1
+      },
+      {
+        "text": "Zvýšit na střední a hnětat 7 minut, dokud není těsto hladké, nelepivé a neoddělí se od mísy",
+        "casovac_min": 7
+      },
+      {
+        "text": "Krátce prohníst na pomoučené desce, dát do olejem vymazané mísy, přikrýt fólií a nechat asi 90 minut kynout na dvojnásobek",
+        "casovac_min": 90
+      },
+      {
+        "text": "Troubu předehřát na 180 °C",
+        "casovac_min": null
+      },
+      {
+        "text": "Těsto rozdělit na 2 díly a každý lehce zmáčknout do obdélníku",
+        "casovac_min": null
+      },
+      {
+        "text": "Horní okraj přeložit zhruba do třetiny a svár stisknout, totéž se spodním, pak přeložit levý a pravý okraj",
+        "casovac_min": null
+      },
+      {
+        "text": "Pevně srolovat do delší tenké veky, uzavřít svár a vyválet do kulata",
+        "casovac_min": null
+      },
+      {
+        "text": "Dát na plech s pečicím papírem, postříkat vodou, přikrýt a nechat 30–45 minut dokynout",
+        "casovac_min": 30
+      },
+      {
+        "text": "Potřít rozšlehaným vejcem a péct 30–35 minut",
+        "casovac_min": 30
+      },
+      {
+        "text": "Nechat na mřížce úplně vychladnout",
+        "casovac_min": null
+      }
+    ],
+    "casy": [
+      {
+        "popis": "Celkem",
+        "hodnota": "3 hodiny"
+      }
+    ],
+    "casti": [
+      {
+        "nazev": "Hlavní část",
+        "cas": "3 hodiny",
+        "ingredience": [
+          {
+            "mnozstvi": "500",
+            "jednotka": "g",
+            "nazev": "hladké pšeničné mouky"
+          },
+          {
+            "mnozstvi": "285",
+            "jednotka": "g",
+            "nazev": "mléka"
+          },
+          {
+            "mnozstvi": "60",
+            "jednotka": "g",
+            "nazev": "změklého másla"
+          },
+          {
+            "mnozstvi": "11",
+            "jednotka": "g",
+            "nazev": "soli"
+          },
+          {
+            "mnozstvi": "6",
+            "jednotka": "g",
+            "nazev": "instantních kvasnic (nebo 20 g čerstvého droždí)"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "vejce na potření"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "trocha oleje na vymazání mísy"
+          }
+        ],
+        "postup": [
+          {
+            "text": "V míse robota promíchat mouku, sůl a instantní kvasnice, teprve pak přidat mléko a máslo",
+            "casovac_min": null
+          },
+          {
+            "text": "Hnětat hákem asi 1 minutu na nejnižší otáčky",
+            "casovac_min": 1
+          },
+          {
+            "text": "Zvýšit na střední a hnětat 7 minut, dokud není těsto hladké, nelepivé a neoddělí se od mísy",
+            "casovac_min": 7
+          },
+          {
+            "text": "Krátce prohníst na pomoučené desce, dát do olejem vymazané mísy, přikrýt fólií a nechat asi 90 minut kynout na dvojnásobek",
+            "casovac_min": 90
+          },
+          {
+            "text": "Troubu předehřát na 180 °C",
+            "casovac_min": null
+          },
+          {
+            "text": "Těsto rozdělit na 2 díly a každý lehce zmáčknout do obdélníku",
+            "casovac_min": null
+          },
+          {
+            "text": "Horní okraj přeložit zhruba do třetiny a svár stisknout, totéž se spodním, pak přeložit levý a pravý okraj",
+            "casovac_min": null
+          },
+          {
+            "text": "Pevně srolovat do delší tenké veky, uzavřít svár a vyválet do kulata",
+            "casovac_min": null
+          },
+          {
+            "text": "Dát na plech s pečicím papírem, postříkat vodou, přikrýt a nechat 30–45 minut dokynout",
+            "casovac_min": 30
+          },
+          {
+            "text": "Potřít rozšlehaným vejcem a péct 30–35 minut",
+            "casovac_min": 30
+          },
+          {
+            "text": "Nechat na mřížce úplně vychladnout",
+            "casovac_min": null
+          }
+        ]
+      }
+    ],
+    "tip": "Jednodušší tvarování: díl rozválet na tenkou placku, srolovat a vyválet do veky. Ve střídce ale mohou být vidět vrstvy."
+  },
+  {
     "slug": "pernik-podle-jana-puncochare",
     "nazev": "Perník podle Jana Punčocháře",
     "cas": "40 minut",
@@ -680,5 +2250,260 @@
       }
     ],
     "tip": ""
+  },
+  {
+    "slug": "vanocka-2",
+    "nazev": "Vánočka 2",
+    "cas": "3 hodiny",
+    "porce": "1 vánočka",
+    "obtiznost": "snadná",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "350",
+        "jednotka": "g",
+        "nazev": "hladké mouky"
+      },
+      {
+        "mnozstvi": "150",
+        "jednotka": "ml",
+        "nazev": "mléka"
+      },
+      {
+        "mnozstvi": "70",
+        "jednotka": "g",
+        "nazev": "rozpuštěného vlažného másla"
+      },
+      {
+        "mnozstvi": "70",
+        "jednotka": "g",
+        "nazev": "cukru krupice"
+      },
+      {
+        "mnozstvi": "30",
+        "jednotka": "g",
+        "nazev": "rozinek"
+      },
+      {
+        "mnozstvi": "30",
+        "jednotka": "g",
+        "nazev": "plátkovaných mandlí (na posypání)"
+      },
+      {
+        "mnozstvi": "20",
+        "jednotka": "g",
+        "nazev": "čerstvého droždí"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "vejce"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "lžíce",
+        "nazev": "vanilkového extraktu (nebo vanilkového cukru)"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "lžička",
+        "nazev": "citronové kůry"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "špetka",
+        "nazev": "soli"
+      },
+      {
+        "mnozstvi": "1",
+        "jednotka": "ks",
+        "nazev": "vejce na potření"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "moučkový cukr na posypání (nepovinný)"
+      }
+    ],
+    "postup": [
+      {
+        "text": "Do mísy robota dát mouku, cukr a špetku soli, promíchat a udělat důlek. Přilít asi polovinu mléka, rozdrobit droždí a s částí mouky rozmíchat řídké těstíčko",
+        "casovac_min": null
+      },
+      {
+        "text": "Zakrýt a nechat vzejít kvásek 15–20 minut, dokud nezvětší objem a není plný bublinek",
+        "casovac_min": 15
+      },
+      {
+        "text": "Přidat zbylé mléko, vejce, rozpuštěné máslo, vanilku a citronovou kůru a hnětat hákem 7 minut",
+        "casovac_min": 7
+      },
+      {
+        "text": "Přidat rozinky a krátce prohníst. Těsto má být hladké a odlepovat se od mísy",
+        "casovac_min": null
+      },
+      {
+        "text": "Zakrýt fólií a nechat 60 minut kynout",
+        "casovac_min": 60
+      },
+      {
+        "text": "Těsto zvážit, rozdělit na 6 stejných dílů, stočit do kuliček a nechat chvíli odpočinout",
+        "casovac_min": null
+      },
+      {
+        "text": "Každý díl vyválet na pramen dlouhý asi 30 cm a uplést vánočku. Oba konce stisknout a podložit pod ni",
+        "casovac_min": null
+      },
+      {
+        "text": "Přenést na plech s pečicím papírem, zakrýt a nechat kynout aspoň 60 minut, dokud viditelně nezvětší objem",
+        "casovac_min": 60
+      },
+      {
+        "text": "Troubu předehřát na 180 °C",
+        "casovac_min": null
+      },
+      {
+        "text": "Potřít rozšlehaným vejcem a posypat mandlemi",
+        "casovac_min": null
+      },
+      {
+        "text": "Vložit do trouby, snížit na 160 °C a péct asi 45 minut. V polovině zkontrolovat a případně přikrýt alobalem",
+        "casovac_min": 45
+      },
+      {
+        "text": "Nechat na mřížce úplně vychladnout, případně posypat moučkovým cukrem",
+        "casovac_min": null
+      }
+    ],
+    "casy": [
+      {
+        "popis": "Celkem",
+        "hodnota": "3 hodiny"
+      }
+    ],
+    "casti": [
+      {
+        "nazev": "Hlavní část",
+        "cas": "3 hodiny",
+        "ingredience": [
+          {
+            "mnozstvi": "350",
+            "jednotka": "g",
+            "nazev": "hladké mouky"
+          },
+          {
+            "mnozstvi": "150",
+            "jednotka": "ml",
+            "nazev": "mléka"
+          },
+          {
+            "mnozstvi": "70",
+            "jednotka": "g",
+            "nazev": "rozpuštěného vlažného másla"
+          },
+          {
+            "mnozstvi": "70",
+            "jednotka": "g",
+            "nazev": "cukru krupice"
+          },
+          {
+            "mnozstvi": "30",
+            "jednotka": "g",
+            "nazev": "rozinek"
+          },
+          {
+            "mnozstvi": "30",
+            "jednotka": "g",
+            "nazev": "plátkovaných mandlí (na posypání)"
+          },
+          {
+            "mnozstvi": "20",
+            "jednotka": "g",
+            "nazev": "čerstvého droždí"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "vejce"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "lžíce",
+            "nazev": "vanilkového extraktu (nebo vanilkového cukru)"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "lžička",
+            "nazev": "citronové kůry"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "špetka",
+            "nazev": "soli"
+          },
+          {
+            "mnozstvi": "1",
+            "jednotka": "ks",
+            "nazev": "vejce na potření"
+          },
+          {
+            "mnozstvi": "",
+            "jednotka": "",
+            "nazev": "moučkový cukr na posypání (nepovinný)"
+          }
+        ],
+        "postup": [
+          {
+            "text": "Do mísy robota dát mouku, cukr a špetku soli, promíchat a udělat důlek. Přilít asi polovinu mléka, rozdrobit droždí a s částí mouky rozmíchat řídké těstíčko",
+            "casovac_min": null
+          },
+          {
+            "text": "Zakrýt a nechat vzejít kvásek 15–20 minut, dokud nezvětší objem a není plný bublinek",
+            "casovac_min": 15
+          },
+          {
+            "text": "Přidat zbylé mléko, vejce, rozpuštěné máslo, vanilku a citronovou kůru a hnětat hákem 7 minut",
+            "casovac_min": 7
+          },
+          {
+            "text": "Přidat rozinky a krátce prohníst. Těsto má být hladké a odlepovat se od mísy",
+            "casovac_min": null
+          },
+          {
+            "text": "Zakrýt fólií a nechat 60 minut kynout",
+            "casovac_min": 60
+          },
+          {
+            "text": "Těsto zvážit, rozdělit na 6 stejných dílů, stočit do kuliček a nechat chvíli odpočinout",
+            "casovac_min": null
+          },
+          {
+            "text": "Každý díl vyválet na pramen dlouhý asi 30 cm a uplést vánočku. Oba konce stisknout a podložit pod ni",
+            "casovac_min": null
+          },
+          {
+            "text": "Přenést na plech s pečicím papírem, zakrýt a nechat kynout aspoň 60 minut, dokud viditelně nezvětší objem",
+            "casovac_min": 60
+          },
+          {
+            "text": "Troubu předehřát na 180 °C",
+            "casovac_min": null
+          },
+          {
+            "text": "Potřít rozšlehaným vejcem a posypat mandlemi",
+            "casovac_min": null
+          },
+          {
+            "text": "Vložit do trouby, snížit na 160 °C a péct asi 45 minut. V polovině zkontrolovat a případně přikrýt alobalem",
+            "casovac_min": 45
+          },
+          {
+            "text": "Nechat na mřížce úplně vychladnout, případně posypat moučkovým cukrem",
+            "casovac_min": null
+          }
+        ]
+      }
+    ],
+    "tip": "Vánočku nechat před pečením opravdu dokynout, jinak prameny v troubě popraskají. Pletení ze 6 pramenů v jedné vrstvě se nesesune."
   }
 ]

@@ -1,0 +1,126 @@
+{
+  "slug": "vanocka-2",
+  "nazev": "Vánočka 2",
+  "cas": "3 hodiny",
+  "porce": "1 vánočka",
+  "obtiznost": "snadná",
+  "foto": "",
+  "ingredience": [
+    {
+      "mnozstvi": "350",
+      "jednotka": "g",
+      "nazev": "hladké mouky"
+    },
+    {
+      "mnozstvi": "150",
+      "jednotka": "ml",
+      "nazev": "mléka"
+    },
+    {
+      "mnozstvi": "70",
+      "jednotka": "g",
+      "nazev": "rozpuštěného vlažného másla"
+    },
+    {
+      "mnozstvi": "70",
+      "jednotka": "g",
+      "nazev": "cukru krupice"
+    },
+    {
+      "mnozstvi": "30",
+      "jednotka": "g",
+      "nazev": "rozinek"
+    },
+    {
+      "mnozstvi": "30",
+      "jednotka": "g",
+      "nazev": "plátkovaných mandlí (na posypání)"
+    },
+    {
+      "mnozstvi": "20",
+      "jednotka": "g",
+      "nazev": "čerstvého droždí"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "vejce"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "lžíce",
+      "nazev": "vanilkového extraktu (nebo vanilkového cukru)"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "lžička",
+      "nazev": "citronové kůry"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "špetka",
+      "nazev": "soli"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "vejce na potření"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "moučkový cukr na posypání (nepovinný)"
+    }
+  ],
+  "postup": [
+    {
+      "text": "Do mísy robota dát mouku, cukr a špetku soli, promíchat a udělat důlek. Přilít asi polovinu mléka, rozdrobit droždí a s částí mouky rozmíchat řídké těstíčko",
+      "casovac_min": null
+    },
+    {
+      "text": "Zakrýt a nechat vzejít kvásek 15–20 minut, dokud nezvětší objem a není plný bublinek",
+      "casovac_min": 15
+    },
+    {
+      "text": "Přidat zbylé mléko, vejce, rozpuštěné máslo, vanilku a citronovou kůru a hnětat hákem 7 minut",
+      "casovac_min": 7
+    },
+    {
+      "text": "Přidat rozinky a krátce prohníst. Těsto má být hladké a odlepovat se od mísy",
+      "casovac_min": null
+    },
+    {
+      "text": "Zakrýt fólií a nechat 60 minut kynout",
+      "casovac_min": 60
+    },
+    {
+      "text": "Těsto zvážit, rozdělit na 6 stejných dílů, stočit do kuliček a nechat chvíli odpočinout",
+      "casovac_min": null
+    },
+    {
+      "text": "Každý díl vyválet na pramen dlouhý asi 30 cm a uplést vánočku. Oba konce stisknout a podložit pod ni",
+      "casovac_min": null
+    },
+    {
+      "text": "Přenést na plech s pečicím papírem, zakrýt a nechat kynout aspoň 60 minut, dokud viditelně nezvětší objem",
+      "casovac_min": 60
+    },
+    {
+      "text": "Troubu předehřát na 180 °C",
+      "casovac_min": null
+    },
+    {
+      "text": "Potřít rozšlehaným vejcem a posypat mandlemi",
+      "casovac_min": null
+    },
+    {
+      "text": "Vložit do trouby, snížit na 160 °C a péct asi 45 minut. V polovině zkontrolovat a případně přikrýt alobalem",
+      "casovac_min": 45
+    },
+    {
+      "text": "Nechat na mřížce úplně vychladnout, případně posypat moučkovým cukrem",
+      "casovac_min": null
+    }
+  ],
+  "tip": "Vánočku nechat před pečením opravdu dokynout, jinak prameny v troubě popraskají. Pletení ze 6 pramenů v jedné vrstvě se nesesune."
+}

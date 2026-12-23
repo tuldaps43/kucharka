@@ -1,0 +1,307 @@
+{
+  "slug": "domaci-vanocka",
+  "nazev": "Domácí vánočka",
+  "cas": "asi 4 a půl hodiny",
+  "porce": "1 velká vánočka",
+  "obtiznost": "náročná",
+  "foto": "",
+  "ingredience": [
+    {
+      "mnozstvi": "600",
+      "jednotka": "g",
+      "nazev": "hladké mouky"
+    },
+    {
+      "mnozstvi": "140",
+      "jednotka": "g",
+      "nazev": "cukru krupice (z toho 50 g do kvásku)"
+    },
+    {
+      "mnozstvi": "250",
+      "jednotka": "ml",
+      "nazev": "teplého plnotučného mléka (dle potřeby)"
+    },
+    {
+      "mnozstvi": "30",
+      "jednotka": "g",
+      "nazev": "čerstvého droždí"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "vejce"
+    },
+    {
+      "mnozstvi": "120",
+      "jednotka": "g",
+      "nazev": "změklého másla"
+    },
+    {
+      "mnozstvi": "50",
+      "jednotka": "g",
+      "nazev": "rozinek"
+    },
+    {
+      "mnozstvi": "25",
+      "jednotka": "g",
+      "nazev": "sekaných mandlí"
+    },
+    {
+      "mnozstvi": "1/2",
+      "jednotka": "lžičky",
+      "nazev": "soli (rovné)"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "špetka",
+      "nazev": "muškátového oříšku"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "lžička",
+      "nazev": "nastrouhané citronové kůry (nebo citronové aroma)"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "vejce"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "lžíce",
+      "nazev": "vody"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "plátky mandlí"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "moučkový cukr na poprášení"
+    }
+  ],
+  "postup": [
+    {
+      "text": "Droždí utřít s 50 g cukru dotekuta, přidat asi 100 ml teplého mléka a nechat vzejít kvásek (15–20 minut)",
+      "casovac_min": 15
+    },
+    {
+      "text": "V míse smíchat vejce, změklé máslo, zbylý cukr, sůl, muškátový oříšek a citronovou kůru",
+      "casovac_min": null
+    },
+    {
+      "text": "Střídavě přidávat mouku, kvásek a zbylé teplé mléko a vypracovat hladké, pružné těsto, které se nelepí na mísu. Podle potřeby přidat mouku nebo po troškách mléko",
+      "casovac_min": null
+    },
+    {
+      "text": "Těsto zakrýt utěrkou a nechat kynout 1 hodinu",
+      "casovac_min": 60
+    },
+    {
+      "text": "Zapracovat rozinky a sekané mandle, těsto prohníst a nechat kynout další 1 hodinu",
+      "casovac_min": 60
+    },
+    {
+      "text": "Plech vyložit pečicím papírem",
+      "casovac_min": null
+    },
+    {
+      "text": "Vykynuté těsto prohníst, rozdělit na 9 stejných dílů a vyválet stejně dlouhé prameny",
+      "casovac_min": null
+    },
+    {
+      "text": "Přímo na plechu poskládat vánočku: nejdřív cop ze 4 pramenů, na něj cop ze 3 a nahoru cop ze 2 pramenů. Každé patro dobře přimáčknout a spojit",
+      "casovac_min": null
+    },
+    {
+      "text": "Propíchnout třemi špejlemi, aby se patra nesesunula",
+      "casovac_min": null
+    },
+    {
+      "text": "Zakrýt utěrkou a nechat na plechu kynout asi 45 minut",
+      "casovac_min": 45
+    },
+    {
+      "text": "Troubu předehřát na 160 °C",
+      "casovac_min": null
+    },
+    {
+      "text": "Vánočku opatrně potřít vejcem rozšlehaným s vodou a posypat plátky mandlí",
+      "casovac_min": null
+    },
+    {
+      "text": "Péct asi 45 minut",
+      "casovac_min": 45
+    },
+    {
+      "text": "Po upečení poprášit moučkovým cukrem",
+      "casovac_min": null
+    }
+  ],
+  "casy": [
+    {
+      "popis": "Příprava",
+      "hodnota": "40 minut"
+    },
+    {
+      "popis": "Kynutí",
+      "hodnota": "asi 3 hodiny"
+    },
+    {
+      "popis": "Pečení",
+      "hodnota": "45 minut"
+    }
+  ],
+  "casti": [
+    {
+      "nazev": "Těsto",
+      "cas": "asi 2 a půl hodiny",
+      "ingredience": [
+        {
+          "mnozstvi": "600",
+          "jednotka": "g",
+          "nazev": "hladké mouky"
+        },
+        {
+          "mnozstvi": "140",
+          "jednotka": "g",
+          "nazev": "cukru krupice (z toho 50 g do kvásku)"
+        },
+        {
+          "mnozstvi": "250",
+          "jednotka": "ml",
+          "nazev": "teplého plnotučného mléka (dle potřeby)"
+        },
+        {
+          "mnozstvi": "30",
+          "jednotka": "g",
+          "nazev": "čerstvého droždí"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "ks",
+          "nazev": "vejce"
+        },
+        {
+          "mnozstvi": "120",
+          "jednotka": "g",
+          "nazev": "změklého másla"
+        },
+        {
+          "mnozstvi": "50",
+          "jednotka": "g",
+          "nazev": "rozinek"
+        },
+        {
+          "mnozstvi": "25",
+          "jednotka": "g",
+          "nazev": "sekaných mandlí"
+        },
+        {
+          "mnozstvi": "1/2",
+          "jednotka": "lžičky",
+          "nazev": "soli (rovné)"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "špetka",
+          "nazev": "muškátového oříšku"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "lžička",
+          "nazev": "nastrouhané citronové kůry (nebo citronové aroma)"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Droždí utřít s 50 g cukru dotekuta, přidat asi 100 ml teplého mléka a nechat vzejít kvásek (15–20 minut)",
+          "casovac_min": 15
+        },
+        {
+          "text": "V míse smíchat vejce, změklé máslo, zbylý cukr, sůl, muškátový oříšek a citronovou kůru",
+          "casovac_min": null
+        },
+        {
+          "text": "Střídavě přidávat mouku, kvásek a zbylé teplé mléko a vypracovat hladké, pružné těsto, které se nelepí na mísu. Podle potřeby přidat mouku nebo po troškách mléko",
+          "casovac_min": null
+        },
+        {
+          "text": "Těsto zakrýt utěrkou a nechat kynout 1 hodinu",
+          "casovac_min": 60
+        },
+        {
+          "text": "Zapracovat rozinky a sekané mandle, těsto prohníst a nechat kynout další 1 hodinu",
+          "casovac_min": 60
+        }
+      ]
+    },
+    {
+      "nazev": "Pletení a pečení",
+      "cas": "asi 2 hodiny",
+      "ingredience": [
+        {
+          "mnozstvi": "1",
+          "jednotka": "ks",
+          "nazev": "vejce"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "lžíce",
+          "nazev": "vody"
+        },
+        {
+          "mnozstvi": "",
+          "jednotka": "",
+          "nazev": "plátky mandlí"
+        },
+        {
+          "mnozstvi": "",
+          "jednotka": "",
+          "nazev": "moučkový cukr na poprášení"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Plech vyložit pečicím papírem",
+          "casovac_min": null
+        },
+        {
+          "text": "Vykynuté těsto prohníst, rozdělit na 9 stejných dílů a vyválet stejně dlouhé prameny",
+          "casovac_min": null
+        },
+        {
+          "text": "Přímo na plechu poskládat vánočku: nejdřív cop ze 4 pramenů, na něj cop ze 3 a nahoru cop ze 2 pramenů. Každé patro dobře přimáčknout a spojit",
+          "casovac_min": null
+        },
+        {
+          "text": "Propíchnout třemi špejlemi, aby se patra nesesunula",
+          "casovac_min": null
+        },
+        {
+          "text": "Zakrýt utěrkou a nechat na plechu kynout asi 45 minut",
+          "casovac_min": 45
+        },
+        {
+          "text": "Troubu předehřát na 160 °C",
+          "casovac_min": null
+        },
+        {
+          "text": "Vánočku opatrně potřít vejcem rozšlehaným s vodou a posypat plátky mandlí",
+          "casovac_min": null
+        },
+        {
+          "text": "Péct asi 45 minut",
+          "casovac_min": 45
+        },
+        {
+          "text": "Po upečení poprášit moučkovým cukrem",
+          "casovac_min": null
+        }
+      ]
+    }
+  ],
+  "tip": "Vánočka je z této dávky hodně velká. Z poloviční dávky stačí péct asi 35 minut (podle komentáře u receptu)."
+}

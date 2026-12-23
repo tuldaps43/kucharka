@@ -1,0 +1,216 @@
+{
+  "slug": "domaci-laskonky",
+  "nazev": "Domácí laskonky",
+  "cas": "2 hodiny a tuhnutí krému přes noc",
+  "porce": "1 dávka",
+  "obtiznost": "střední",
+  "foto": "",
+  "ingredience": [
+    {
+      "mnozstvi": "3",
+      "jednotka": "ks",
+      "nazev": "bílky"
+    },
+    {
+      "mnozstvi": "165",
+      "jednotka": "g",
+      "nazev": "cukru krupice"
+    },
+    {
+      "mnozstvi": "85",
+      "jednotka": "g",
+      "nazev": "ořechů (nebo kokosu)"
+    },
+    {
+      "mnozstvi": "50",
+      "jednotka": "g",
+      "nazev": "moučkového cukru"
+    },
+    {
+      "mnozstvi": "200",
+      "jednotka": "g",
+      "nazev": "cukru krupice"
+    },
+    {
+      "mnozstvi": "200",
+      "jednotka": "ml",
+      "nazev": "smetany ke šlehání"
+    }
+  ],
+  "postup": [
+    {
+      "text": "Troubu předehřát na 120 °C",
+      "casovac_min": null
+    },
+    {
+      "text": "Bílky s krupicovým cukrem šlehat v rendlíku v horké lázni asi 15 minut, dokud nevznikne opravdu tuhá pěna",
+      "casovac_min": 15
+    },
+    {
+      "text": "Nechat mírně zchladnout a vmíchat ořechy smíchané s moučkovým cukrem. Dál už nešlehat",
+      "casovac_min": null
+    },
+    {
+      "text": "Hmotu natřít přes šablonu na plech s pečicím papírem, uhladit, přebytek stáhnout a šablonu opatrně zvednout",
+      "casovac_min": null
+    },
+    {
+      "text": "Péct asi 15 minut při 120 °C",
+      "casovac_min": 15
+    },
+    {
+      "text": "Stáhnout na 80 °C a dosušit s otevřenými dvířky asi 30 minut, dokud nepůjdou lehce odloupnout od papíru",
+      "casovac_min": 30
+    },
+    {
+      "text": "V silnostěnné pánvi za stálého míchání rozehřát cukr",
+      "casovac_min": null
+    },
+    {
+      "text": "Jakmile začne karamelizovat, odstavit a asi po minutě zalít smetanou (nevadí, když není všechen cukr rozpuštěný)",
+      "casovac_min": 1
+    },
+    {
+      "text": "Pozor na popálení, směs prudce zpění. Dál zahřívat a míchat vařečkou, dokud se všechny žmolky nerozpustí",
+      "casovac_min": null
+    },
+    {
+      "text": "Hladký karamel přelít do misky a nechat do druhého dne ztuhnout",
+      "casovac_min": null
+    },
+    {
+      "text": "Ztuhlý karamelový základ našlehat (pro větší množství ho lze zašlehat do další našlehané smetany)",
+      "casovac_min": null
+    },
+    {
+      "text": "Laskonky slepit krémem po dvou",
+      "casovac_min": null
+    },
+    {
+      "text": "Případně ozdobit rozehřátou čokoládou",
+      "casovac_min": null
+    }
+  ],
+  "casy": [
+    {
+      "popis": "Příprava",
+      "hodnota": "1 hodina"
+    },
+    {
+      "popis": "Pečení a sušení",
+      "hodnota": "asi 1 hodina"
+    },
+    {
+      "popis": "Tuhnutí krému",
+      "hodnota": "do druhého dne"
+    }
+  ],
+  "casti": [
+    {
+      "nazev": "Korpusy",
+      "cas": "asi 1 a půl hodiny",
+      "ingredience": [
+        {
+          "mnozstvi": "3",
+          "jednotka": "ks",
+          "nazev": "bílky"
+        },
+        {
+          "mnozstvi": "165",
+          "jednotka": "g",
+          "nazev": "cukru krupice"
+        },
+        {
+          "mnozstvi": "85",
+          "jednotka": "g",
+          "nazev": "ořechů (nebo kokosu)"
+        },
+        {
+          "mnozstvi": "50",
+          "jednotka": "g",
+          "nazev": "moučkového cukru"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Troubu předehřát na 120 °C",
+          "casovac_min": null
+        },
+        {
+          "text": "Bílky s krupicovým cukrem šlehat v rendlíku v horké lázni asi 15 minut, dokud nevznikne opravdu tuhá pěna",
+          "casovac_min": 15
+        },
+        {
+          "text": "Nechat mírně zchladnout a vmíchat ořechy smíchané s moučkovým cukrem. Dál už nešlehat",
+          "casovac_min": null
+        },
+        {
+          "text": "Hmotu natřít přes šablonu na plech s pečicím papírem, uhladit, přebytek stáhnout a šablonu opatrně zvednout",
+          "casovac_min": null
+        },
+        {
+          "text": "Péct asi 15 minut při 120 °C",
+          "casovac_min": 15
+        },
+        {
+          "text": "Stáhnout na 80 °C a dosušit s otevřenými dvířky asi 30 minut, dokud nepůjdou lehce odloupnout od papíru",
+          "casovac_min": 30
+        }
+      ]
+    },
+    {
+      "nazev": "Karamelový krém",
+      "cas": "asi 30 minut a tuhnutí do druhého dne",
+      "ingredience": [
+        {
+          "mnozstvi": "200",
+          "jednotka": "g",
+          "nazev": "cukru krupice"
+        },
+        {
+          "mnozstvi": "200",
+          "jednotka": "ml",
+          "nazev": "smetany ke šlehání"
+        }
+      ],
+      "postup": [
+        {
+          "text": "V silnostěnné pánvi za stálého míchání rozehřát cukr",
+          "casovac_min": null
+        },
+        {
+          "text": "Jakmile začne karamelizovat, odstavit a asi po minutě zalít smetanou (nevadí, když není všechen cukr rozpuštěný)",
+          "casovac_min": 1
+        },
+        {
+          "text": "Pozor na popálení, směs prudce zpění. Dál zahřívat a míchat vařečkou, dokud se všechny žmolky nerozpustí",
+          "casovac_min": null
+        },
+        {
+          "text": "Hladký karamel přelít do misky a nechat do druhého dne ztuhnout",
+          "casovac_min": null
+        }
+      ]
+    },
+    {
+      "nazev": "Dokončení",
+      "cas": "asi 20 minut",
+      "ingredience": [],
+      "postup": [
+        {
+          "text": "Ztuhlý karamelový základ našlehat (pro větší množství ho lze zašlehat do další našlehané smetany)",
+          "casovac_min": null
+        },
+        {
+          "text": "Laskonky slepit krémem po dvou",
+          "casovac_min": null
+        },
+        {
+          "text": "Případně ozdobit rozehřátou čokoládou",
+          "casovac_min": null
+        }
+      ]
+    }
+  ],
+  "tip": "Korpusy lze upéct do zásoby, krém si připravit den předem. Místo ořechů jde použít kokos, nebo těsto rozdělit a udělat obě varianty."
+}

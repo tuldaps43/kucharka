@@ -1,0 +1,305 @@
+{
+  "slug": "iselske-orechove-dorticky",
+  "nazev": "Išelské ořechové dortíčky",
+  "cas": "asi 2 hodiny a odležení",
+  "porce": "asi 30 ks",
+  "obtiznost": "střední",
+  "foto": "",
+  "ingredience": [
+    {
+      "mnozstvi": "140",
+      "jednotka": "g",
+      "nazev": "hladké mouky"
+    },
+    {
+      "mnozstvi": "10",
+      "jednotka": "g",
+      "nazev": "kakaa (přírodního či holandského)"
+    },
+    {
+      "mnozstvi": "50",
+      "jednotka": "g",
+      "nazev": "moučkového cukru"
+    },
+    {
+      "mnozstvi": "25",
+      "jednotka": "g",
+      "nazev": "mletých vlašských ořechů"
+    },
+    {
+      "mnozstvi": "100",
+      "jednotka": "g",
+      "nazev": "másla (jen lehce povoleného)"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "ks",
+      "nazev": "žloutek"
+    },
+    {
+      "mnozstvi": "1",
+      "jednotka": "špetka",
+      "nazev": "skořice"
+    },
+    {
+      "mnozstvi": "50",
+      "jednotka": "g",
+      "nazev": "mletých vlašských ořechů"
+    },
+    {
+      "mnozstvi": "50",
+      "jednotka": "g",
+      "nazev": "moučkového cukru"
+    },
+    {
+      "mnozstvi": "50",
+      "jednotka": "g",
+      "nazev": "změklého másla"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "lžíce",
+      "nazev": "rumu (pár lžic, podle chuti)"
+    },
+    {
+      "mnozstvi": "100",
+      "jednotka": "g",
+      "nazev": "hořké čokolády (50–60 %)"
+    },
+    {
+      "mnozstvi": "10–15",
+      "jednotka": "g",
+      "nazev": "kakaového másla"
+    },
+    {
+      "mnozstvi": "",
+      "jednotka": "",
+      "nazev": "půlky vlašských ořechů"
+    }
+  ],
+  "postup": [
+    {
+      "text": "Do mísy prosít mouku, kakao, skořici a cukr, přidat ořechy, máslo a žloutek a vypracovat těsto (v robotu plochou metlou)",
+      "casovac_min": null
+    },
+    {
+      "text": "Zabalit do fólie a nechat několik hodin, ideálně přes noc, odležet v chladu",
+      "casovac_min": null
+    },
+    {
+      "text": "Troubu předehřát na 180 °C, horký vzduch",
+      "casovac_min": null
+    },
+    {
+      "text": "Na lehce pomoučněné ploše vyválet těsto na 4 mm a vykrojit kolečka o průměru 4 cm",
+      "casovac_min": null
+    },
+    {
+      "text": "Péct na plechu s pečicím papírem asi 8–10 minut",
+      "casovac_min": 8
+    },
+    {
+      "text": "Nechat úplně vychladnout",
+      "casovac_min": null
+    },
+    {
+      "text": "Máslo utřít s cukrem a rumem do pěny, rum přidávat postupně, aby se krém nesrazil",
+      "casovac_min": null
+    },
+    {
+      "text": "Vmíchat mleté ořechy",
+      "casovac_min": null
+    },
+    {
+      "text": "Sáčkem nanést náplň na polovinu koleček, přiklopit druhými a lehce přimáčknout",
+      "casovac_min": null
+    },
+    {
+      "text": "Dát do chladu ztuhnout",
+      "casovac_min": null
+    },
+    {
+      "text": "Rozpustit asi dvě třetiny čokolády, přidat kakaové máslo a zbylou třetinu a míchat do úplného rozpuštění",
+      "casovac_min": null
+    },
+    {
+      "text": "Postupně namáčet polovinu každého slepeného dortíčku",
+      "casovac_min": null
+    },
+    {
+      "text": "Než poleva ztuhne, ozdobit půlkou ořechu",
+      "casovac_min": null
+    },
+    {
+      "text": "Nechat v chladu několik dní rozležet",
+      "casovac_min": null
+    }
+  ],
+  "casy": [
+    {
+      "popis": "Odležení těsta",
+      "hodnota": "několik hodin, ideálně přes noc"
+    },
+    {
+      "popis": "Pečení",
+      "hodnota": "8 až 10 minut na plech"
+    },
+    {
+      "popis": "Rozležení hotových",
+      "hodnota": "několik dní"
+    }
+  ],
+  "casti": [
+    {
+      "nazev": "Kakaové těsto",
+      "cas": "několik hodin až přes noc",
+      "ingredience": [
+        {
+          "mnozstvi": "140",
+          "jednotka": "g",
+          "nazev": "hladké mouky"
+        },
+        {
+          "mnozstvi": "10",
+          "jednotka": "g",
+          "nazev": "kakaa (přírodního či holandského)"
+        },
+        {
+          "mnozstvi": "50",
+          "jednotka": "g",
+          "nazev": "moučkového cukru"
+        },
+        {
+          "mnozstvi": "25",
+          "jednotka": "g",
+          "nazev": "mletých vlašských ořechů"
+        },
+        {
+          "mnozstvi": "100",
+          "jednotka": "g",
+          "nazev": "másla (jen lehce povoleného)"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "ks",
+          "nazev": "žloutek"
+        },
+        {
+          "mnozstvi": "1",
+          "jednotka": "špetka",
+          "nazev": "skořice"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Do mísy prosít mouku, kakao, skořici a cukr, přidat ořechy, máslo a žloutek a vypracovat těsto (v robotu plochou metlou)",
+          "casovac_min": null
+        },
+        {
+          "text": "Zabalit do fólie a nechat několik hodin, ideálně přes noc, odležet v chladu",
+          "casovac_min": null
+        },
+        {
+          "text": "Troubu předehřát na 180 °C, horký vzduch",
+          "casovac_min": null
+        },
+        {
+          "text": "Na lehce pomoučněné ploše vyválet těsto na 4 mm a vykrojit kolečka o průměru 4 cm",
+          "casovac_min": null
+        },
+        {
+          "text": "Péct na plechu s pečicím papírem asi 8–10 minut",
+          "casovac_min": 8
+        },
+        {
+          "text": "Nechat úplně vychladnout",
+          "casovac_min": null
+        }
+      ]
+    },
+    {
+      "nazev": "Ořechová náplň",
+      "cas": "asi 20 minut",
+      "ingredience": [
+        {
+          "mnozstvi": "50",
+          "jednotka": "g",
+          "nazev": "mletých vlašských ořechů"
+        },
+        {
+          "mnozstvi": "50",
+          "jednotka": "g",
+          "nazev": "moučkového cukru"
+        },
+        {
+          "mnozstvi": "50",
+          "jednotka": "g",
+          "nazev": "změklého másla"
+        },
+        {
+          "mnozstvi": "",
+          "jednotka": "lžíce",
+          "nazev": "rumu (pár lžic, podle chuti)"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Máslo utřít s cukrem a rumem do pěny, rum přidávat postupně, aby se krém nesrazil",
+          "casovac_min": null
+        },
+        {
+          "text": "Vmíchat mleté ořechy",
+          "casovac_min": null
+        },
+        {
+          "text": "Sáčkem nanést náplň na polovinu koleček, přiklopit druhými a lehce přimáčknout",
+          "casovac_min": null
+        },
+        {
+          "text": "Dát do chladu ztuhnout",
+          "casovac_min": null
+        }
+      ]
+    },
+    {
+      "nazev": "Dokončení",
+      "cas": "asi 30 minut a několik dní odležení",
+      "ingredience": [
+        {
+          "mnozstvi": "100",
+          "jednotka": "g",
+          "nazev": "hořké čokolády (50–60 %)"
+        },
+        {
+          "mnozstvi": "10–15",
+          "jednotka": "g",
+          "nazev": "kakaového másla"
+        },
+        {
+          "mnozstvi": "",
+          "jednotka": "",
+          "nazev": "půlky vlašských ořechů"
+        }
+      ],
+      "postup": [
+        {
+          "text": "Rozpustit asi dvě třetiny čokolády, přidat kakaové máslo a zbylou třetinu a míchat do úplného rozpuštění",
+          "casovac_min": null
+        },
+        {
+          "text": "Postupně namáčet polovinu každého slepeného dortíčku",
+          "casovac_min": null
+        },
+        {
+          "text": "Než poleva ztuhne, ozdobit půlkou ořechu",
+          "casovac_min": null
+        },
+        {
+          "text": "Nechat v chladu několik dní rozležet",
+          "casovac_min": null
+        }
+      ]
+    }
+  ],
+  "tip": "Podle autorky vydrží asi 14 dní, proto je plní až těsně před svátky. Kakaové máslo lze nahradit kokosovým olejem."
+}

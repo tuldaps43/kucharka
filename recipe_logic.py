@@ -251,9 +251,9 @@ class Recipe:
                     for index, section in enumerate(self.casti)
                     if section.cas.strip()
                 ]
-        if self.casy:
+        if self.casy and not self.cas:
             main_time = next((item.hodnota for item in self.casy if item.hodnota.strip()), "")
-            self.cas = main_time or self.cas
+            self.cas = main_time
         self.slug = generate_slug(self.nazev) if not self.slug else self.slug
 
 
