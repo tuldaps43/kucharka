@@ -12,6 +12,8 @@
   --warning: #e1a500;
   --shadow: 0 12px 30px rgba(57, 36, 27, 0.12);
   --timer-bar-height: 90px;
+  --topbar-height: 68px;
+  --sticky-ui-height: 68px;
   --safe-top: env(safe-area-inset-top, 0px);
   --safe-bottom: env(safe-area-inset-bottom, 0px);
 }
@@ -204,7 +206,6 @@ img {
 
 .recipe-detail {
   padding: 0 0 20px;
-  overflow: hidden;
 }
 
 .detail-header {
@@ -216,6 +217,7 @@ img {
   max-height: 280px;
   object-fit: cover;
   background: #ebd7d0;
+  border-radius: 18px 18px 0 0;
 }
 
 .detail-content {
@@ -263,6 +265,34 @@ img {
   background: var(--surface-strong);
   padding: 12px;
   margin-top: 12px;
+  min-height: calc(100vh - var(--sticky-ui-height) - 24px);
+  min-height: calc(100dvh - var(--sticky-ui-height) - 24px);
+}
+
+.section-ingredients-panel {
+  position: sticky;
+  top: var(--sticky-ui-height);
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  height: max(140px, calc((100vh - var(--sticky-ui-height)) / 2 - 12px));
+  height: max(140px, calc((100dvh - var(--sticky-ui-height)) / 2 - 12px));
+  padding: 12px;
+  margin: -12px -12px 0;
+  background: var(--surface-strong);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(57, 36, 27, 0.1);
+}
+
+.section-ingredient-list {
+  min-height: 0;
+  flex: 1;
+  align-content: start;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 2px;
 }
 
 .section-card-header {
@@ -338,6 +368,7 @@ img {
   background: transparent;
   margin-top: 2px;
   position: relative;
+  flex-shrink: 0;
 }
 
 .check-toggle.checked {
@@ -361,7 +392,7 @@ img {
 }
 
 .check-item.done .ingredient-text,
-.check-item.done .step-text {
+.step-item.done .step-text {
   text-decoration: line-through;
 }
 
@@ -416,7 +447,7 @@ img {
 
 .timer-bar {
   position: sticky;
-  top: 0;
+  top: var(--topbar-height);
   z-index: 25;
   display: none;
   gap: 10px;
@@ -508,5 +539,27 @@ img {
 
   .recipe-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-height: 500px) {
+  .topbar {
+    min-height: 0;
+    padding-top: calc(4px + var(--safe-top));
+    padding-bottom: 4px;
+  }
+
+  .timer-bar {
+    padding: 4px 8px;
+  }
+
+  .timer-pill {
+    min-height: 40px;
+    padding: 2px 6px;
+  }
+
+  .section-ingredients-panel {
+    height: max(96px, calc((100vh - var(--sticky-ui-height)) / 2 - 12px));
+    height: max(96px, calc((100dvh - var(--sticky-ui-height)) / 2 - 12px));
   }
 }

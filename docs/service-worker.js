@@ -1,11 +1,11 @@
-const CACHE_VERSION = 'kucharka-v3';
+const CACHE_VERSION = 'kucharka-v4';
 const APP_CACHE = `kucharka-app-${CACHE_VERSION}`;
 const DATA_CACHE = `kucharka-data-${CACHE_VERSION}`;
 const APP_SHELL = [
   './',
   './index.html',
-  './styles.css',
-  './app.js',
+  './styles.css?v=4',
+  './app.js?v=4',
   './manifest.webmanifest'
 ];
 

@@ -6,7 +6,7 @@ const STORAGE_KEYS = {
   TIMERS: 'kucharka_timers'
 };
 
-const SERVICE_WORKER_URL = './service-worker.js?v=3';
+const SERVICE_WORKER_URL = './service-worker.js?v=4';
 
 const state = {
   recipes: [],
@@ -31,6 +31,7 @@ const dom = {
   searchInput: document.getElementById('searchInput'),
   backButton: document.getElementById('backButton'),
   appTitle: document.getElementById('appTitle'),
+  topbar: document.querySelector('.topbar'),
   timerBar: document.getElementById('timerBar'),
   recipeDetail: document.getElementById('recipeDetail'),
   globalAlert: document.getElementById('globalAlert'),
@@ -557,6 +558,9 @@ function showDetailPage(recipeSlug) {
     const sectionCard = document.createElement('section');
     sectionCard.className = 'section-card';
 
+    const ingredientsPanel = document.createElement('div');
+    ingredientsPanel.className = 'section-ingredients-panel';
+
     const sectionHeader = document.createElement('div');
     sectionHeader.className = 'section-card-header';
     const sectionName = document.createElement('h4');
@@ -569,15 +573,17 @@ function showDetailPage(recipeSlug) {
       sectionTime.textContent = `Čas: ${section.cas}`;
       sectionHeader.appendChild(sectionTime);
     }
-    sectionCard.appendChild(sectionHeader);
+    ingredientsPanel.appendChild(sectionHeader);
 
     const ingredientsTitle = document.createElement('h5');
     ingredientsTitle.className = 'section-subtitle';
     ingredientsTitle.textContent = 'Suroviny';
-    sectionCard.appendChild(ingredientsTitle);
+    ingredientsPanel.appendChild(ingredientsTitle);
 
     const ingredientList = document.createElement('ul');
-    ingredientList.className = 'list-box';
+    ingredientList.className = 'list-box section-ingredient-list';
+    ingredientList.tabIndex = 0;
+    ingredientList.setAttribute('aria-label', `Suroviny: ${sectionName.textContent}`);
     const sectionIngredients = getSectionIngredients(section);
     if (!sectionIngredients.length) {
       const emptyIngredients = document.createElement('li');
@@ -597,13 +603,16 @@ function showDetailPage(recipeSlug) {
         toggle.type = 'button';
         toggle.className = 'check-toggle';
         toggle.setAttribute('aria-label', 'Označit ingredienci');
+        toggle.setAttribute('aria-pressed', String(getIngredientState(recipeSlug, ingredientKey)));
         if (getIngredientState(recipeSlug, ingredientKey)) {
           toggle.classList.add('checked');
         }
         toggle.addEventListener('click', () => {
           const nextValue = !getIngredientState(recipeSlug, ingredientKey);
           setIngredientState(recipeSlug, ingredientKey, nextValue);
-          renderDetailForCurrentRecipe();
+          item.classList.toggle('done', nextValue);
+          toggle.classList.toggle('checked', nextValue);
+          toggle.setAttribute('aria-pressed', String(nextValue));
         });
 
         const text = document.createElement('span');
@@ -615,7 +624,8 @@ function showDetailPage(recipeSlug) {
         globalIngredientIndex += 1;
       });
     }
-    sectionCard.appendChild(ingredientList);
+    ingredientsPanel.appendChild(ingredientList);
+    sectionCard.appendChild(ingredientsPanel);
 
     const stepsTitle = document.createElement('h5');
     stepsTitle.className = 'section-subtitle';
@@ -646,13 +656,17 @@ function showDetailPage(recipeSlug) {
         const toggle = document.createElement('button');
         toggle.type = 'button';
         toggle.className = 'check-toggle';
+        toggle.setAttribute('aria-label', `Označit krok ${index + 1}`);
+        toggle.setAttribute('aria-pressed', String(getStepState(recipeSlug, stepKey)));
         if (getStepState(recipeSlug, stepKey)) {
           toggle.classList.add('checked');
         }
         toggle.addEventListener('click', () => {
           const nextValue = !getStepState(recipeSlug, stepKey);
           setStepState(recipeSlug, stepKey, nextValue);
-          renderDetailForCurrentRecipe();
+          card.classList.toggle('done', nextValue);
+          toggle.classList.toggle('checked', nextValue);
+          toggle.setAttribute('aria-pressed', String(nextValue));
         });
 
         const text = document.createElement('span');
@@ -740,6 +754,7 @@ function renderTimerBar() {
   dom.timerBar.innerHTML = '';
   if (!activeTimers.length) {
     dom.timerBar.classList.remove('visible');
+    updateStickyOffsets();
     return;
   }
 
@@ -783,6 +798,7 @@ function renderTimerBar() {
   });
 
   dom.timerBar.classList.add('visible');
+  updateStickyOffsets();
 }
 
 function formatCountdown(ms) {
@@ -1016,12 +1032,24 @@ async function refreshServiceWorker() {
     return;
   }
 
-  const registrations = await navigator.serviceWorker.getRegistrations();
-  await Promise.all(registrations.map((registration) => registration.unregister()));
   await navigator.serviceWorker.register(SERVICE_WORKER_URL, { updateViaCache: 'none' });
 }
 
+function updateStickyOffsets() {
+  const topbarHeight = dom.topbar.getBoundingClientRect().height;
+  const timerHeight = dom.timerBar.getBoundingClientRect().height;
+  document.documentElement.style.setProperty('--topbar-height', `${topbarHeight}px`);
+  document.documentElement.style.setProperty('--sticky-ui-height', `${topbarHeight + timerHeight}px`);
+}
+
 function bindEvents() {
+  updateStickyOffsets();
+  window.addEventListener('resize', updateStickyOffsets);
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(updateStickyOffsets);
+    observer.observe(dom.topbar);
+    observer.observe(dom.timerBar);
+  }
   dom.searchInput.addEventListener('input', (event) => {
     state.searchText = event.target.value;
     renderList();
