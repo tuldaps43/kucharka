@@ -2505,5 +2505,89 @@
       }
     ],
     "tip": "Vánočku nechat před pečením opravdu dokynout, jinak prameny v troubě popraskají. Pletení ze 6 pramenů v jedné vrstvě se nesesune."
+  },
+  {
+    "slug": "domaci-rohliky",
+    "nazev": "Domácí rohlíky",
+    "cas": "asi 3 hodiny",
+    "porce": "10 až 12 ks",
+    "obtiznost": "střední",
+    "foto": "",
+    "ingredience": [
+      {
+        "mnozstvi": "500",
+        "jednotka": "g",
+        "nazev": "hladké mouky"
+      },
+      {
+        "mnozstvi": "65",
+        "jednotka": "g",
+        "nazev": "másla pokojové teploty"
+      },
+      {
+        "mnozstvi": "10",
+        "jednotka": "g",
+        "nazev": "soli"
+      },
+      {
+        "mnozstvi": "5",
+        "jednotka": "g",
+        "nazev": "cukru krystal"
+      },
+      {
+        "mnozstvi": "300",
+        "jednotka": "ml",
+        "nazev": "podmáslí (nebo mléka)"
+      },
+      {
+        "mnozstvi": "21",
+        "jednotka": "g",
+        "nazev": "čerstvého droždí (půl kostky)"
+      },
+      {
+        "mnozstvi": "",
+        "jednotka": "",
+        "nazev": "mák, sezam, hrubozrnná sůl nebo kmín na posypání"
+      }
+    ],
+    "postup": [
+      {
+        "text": "V míse robota smíchat mouku, sůl a cukr, přidat máslo na kostky a promíchat",
+        "casovac_min": null
+      },
+      {
+        "text": "Přilít podmáslí, nadrobit droždí a asi 10 minut hníst do hladkého těsta",
+        "casovac_min": 10
+      },
+      {
+        "text": "Ručně vypracovat do koule, přikrýt utěrkou a nechat v teple kynout asi 1,5 hodiny na dvojnásobek. Během kynutí 1–2× prohníst",
+        "casovac_min": 90
+      },
+      {
+        "text": "Rozdělit na 10 stejných dílů (menší rohlíky na víc), stočit do bochánků, přikrýt a nechat 20 minut kynout",
+        "casovac_min": 20
+      },
+      {
+        "text": "Každý bochánek rozválet do protáhlého trojúhelníku a srolovat od široké strany ke špičce",
+        "casovac_min": null
+      },
+      {
+        "text": "Rozložit s rozestupy na 2 plechy s pečicím papírem, ohnout do oblouku, postříkat vodou a posypat",
+        "casovac_min": null
+      },
+      {
+        "text": "Přikrýt a nechat asi 20 minut dokynout",
+        "casovac_min": 20
+      },
+      {
+        "text": "Péct ve vyhřáté troubě na 200 °C asi 10–15 minut dozlatova, každý plech zvlášť",
+        "casovac_min": 10
+      },
+      {
+        "text": "Nechat chvíli vystydnout",
+        "casovac_min": null
+      }
+    ],
+    "tip": "Nejlepší jsou v den pečení, zbytek lze zamrazit."
   }
 ]
